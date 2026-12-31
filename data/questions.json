@@ -1,0 +1,5427 @@
+{
+  "title": "أسئلة مادة المحاسبة",
+  "description": "بنك الأسئلة مستخرج من ملف أسئلة المقرر، ومدعوم بإجابات وملاحظات الملخص. الأسئلة التي لا تتوفر لها خيارات محفوظة كنمط إظهار الحل.",
+  "sources": [
+    "أسئلة المقرر محلولة لمادة BAC 401 .pdf",
+    "ملخص مدخل إلى المحاسبة – أسئلة المحاضرات"
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": "المحاضرة الأولى"
+    },
+    {
+      "id": 2,
+      "title": "المحاضرة الثانية"
+    },
+    {
+      "id": 3,
+      "title": "المحاضرة الثالثة"
+    },
+    {
+      "id": 4,
+      "title": "المحاضرة الرابعة"
+    },
+    {
+      "id": 5,
+      "title": "المحاضرة الخامسة"
+    },
+    {
+      "id": 6,
+      "title": "المحاضرة السادسة"
+    },
+    {
+      "id": 7,
+      "title": "المحاضرة السابعة"
+    },
+    {
+      "id": 8,
+      "title": "المحاضرة الثامنة"
+    },
+    {
+      "id": 9,
+      "title": "المحاضرة التاسعة"
+    },
+    {
+      "id": 10,
+      "title": "المحاضرة العاشرة"
+    },
+    {
+      "id": 11,
+      "title": "المحاضرة الحادية عشرة"
+    }
+  ],
+  "questions": [
+    {
+      "id": "book-001",
+      "chapter": 1,
+      "question": "تطورت مهنة المحاسبة خلال العصور المختلفة فهي",
+      "options": [
+        {
+          "key": "A",
+          "text": "فن"
+        },
+        {
+          "key": "B",
+          "text": "علم"
+        },
+        {
+          "key": "C",
+          "text": "نظام للمعلومات"
+        },
+        {
+          "key": "D",
+          "text": "كل ما سبق"
+        }
+      ],
+      "answer": "D",
+      "answerText": "كل ما سبق",
+      "sourcePage": 2,
+      "sourcePageOptions": 2,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "كل ما سبق صحيح (فن وعلم ونظام للمعلومات).",
+      "summaryAnswer": "D",
+      "summaryQuestion": "تطورت مهنة المحاسبة خلال العصور المختلفة فهي",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الأولى",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "كل ما سبق صحيح (فن وعلم ونظام للمعلومات)."
+    },
+    {
+      "id": "book-002",
+      "chapter": 1,
+      "question": "تهدف المحاسبة إلى تقديم معلومات ألطراف",
+      "options": [
+        {
+          "key": "A",
+          "text": "داخلية"
+        },
+        {
+          "key": "B",
+          "text": "خارجية"
+        },
+        {
+          "key": "C",
+          "text": "A + B"
+        },
+        {
+          "key": "D",
+          "text": "الشيء مما سبق"
+        }
+      ],
+      "answer": "C",
+      "answerText": "A + B",
+      "sourcePage": 2,
+      "sourcePageOptions": 2,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "داخلية وخارجية.",
+      "summaryAnswer": "C",
+      "summaryQuestion": "تهدف المحاسبة إلى تقديم معلومات ألطراف",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الأولى",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "داخلية وخارجية."
+    },
+    {
+      "id": "book-003",
+      "chapter": 1,
+      "question": "يتكون الإطار النظري للمحاسبة",
+      "options": [
+        {
+          "key": "A",
+          "text": "الفروض"
+        },
+        {
+          "key": "B",
+          "text": "المبادئ"
+        },
+        {
+          "key": "C",
+          "text": "المفاهيم"
+        },
+        {
+          "key": "D",
+          "text": "كل ما سبق"
+        }
+      ],
+      "answer": "D",
+      "answerText": "كل ما سبق",
+      "sourcePage": 2,
+      "sourcePageOptions": 2,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "كل ما سبق صحيح (الفروض والمبادئ والمفاهيم).",
+      "summaryAnswer": "D",
+      "summaryQuestion": "يتكون الإطار النظري للمحاسبة من",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الأولى",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "كل ما سبق صحيح (الفروض والمبادئ والمفاهيم)."
+    },
+    {
+      "id": "book-004",
+      "chapter": 1,
+      "question": "يتحقق الإيراد محاسبياً",
+      "options": [
+        {
+          "key": "A",
+          "text": "بالبيع"
+        },
+        {
+          "key": "B",
+          "text": "بالتحصيل النقدي"
+        },
+        {
+          "key": "C",
+          "text": "بالتقسيط"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "A",
+      "answerText": "بالبيع",
+      "sourcePage": 2,
+      "sourcePageOptions": 2,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "بالبيع.",
+      "summaryAnswer": "A",
+      "summaryQuestion": "يتحقق الإيراد محاسبياً",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الأولى",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "بالبيع."
+    },
+    {
+      "id": "book-005",
+      "chapter": 1,
+      "question": "يتحقق مبدأ الإفصاح الكامل من خلال",
+      "options": [
+        {
+          "key": "A",
+          "text": "المالحظات"
+        },
+        {
+          "key": "B",
+          "text": "الجداول التوضيحية"
+        },
+        {
+          "key": "C",
+          "text": "A + B"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "C",
+      "answerText": "A + B",
+      "sourcePage": 2,
+      "sourcePageOptions": 2,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "المالحظات والجداول التوضيحية.",
+      "summaryAnswer": "C",
+      "summaryQuestion": "يتحقق مبدأ الإفصاح الكامل من خلال",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الأولى",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "المالحظات والجداول التوضيحية."
+    },
+    {
+      "id": "book-006",
+      "chapter": 1,
+      "question": "فرض الشخصية المعنوية ينص على أن للمنشأة شخصية عن شخصية مالكها",
+      "options": [
+        {
+          "key": "A",
+          "text": "مستقلة"
+        },
+        {
+          "key": "B",
+          "text": "غير منفصلة"
+        },
+        {
+          "key": "C",
+          "text": "A + B"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "A",
+      "answerText": "مستقلة",
+      "sourcePage": 2,
+      "sourcePageOptions": 3,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "مستقلة.",
+      "summaryAnswer": "A",
+      "summaryQuestion": "فرض الشخصية المعنوية ينص على أن للمنشأة شخصية.........عن شخصية مالكها",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الأولى",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "مستقلة."
+    },
+    {
+      "id": "book-007",
+      "chapter": 1,
+      "question": "تعد القوائم المالية في المنشأة بفرض أنها في حالة",
+      "options": [
+        {
+          "key": "A",
+          "text": "تصفية"
+        },
+        {
+          "key": "B",
+          "text": "مستمرة لفترات طويلة"
+        },
+        {
+          "key": "C",
+          "text": "مستمرة لفترات قصيرة"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "B",
+      "answerText": "مستمرة لفترات طويلة",
+      "sourcePage": 3,
+      "sourcePageOptions": 3,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "مستمرة لفترات طويلة.",
+      "summaryAnswer": "B",
+      "summaryQuestion": "تع د القوائم المالية في المنشأة بفرض أنها في حالة",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الأولى",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "مستمرة لفترات طويلة."
+    },
+    {
+      "id": "book-008",
+      "chapter": 1,
+      "question": "ينص فرض القياس النقدي على أن القو ة الشرائية",
+      "options": [
+        {
+          "key": "A",
+          "text": "ثابتة"
+        },
+        {
+          "key": "B",
+          "text": "متغيرة"
+        },
+        {
+          "key": "C",
+          "text": "A + B"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "B",
+      "answerText": "متغيرة",
+      "sourcePage": 3,
+      "sourcePageOptions": 3,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "متغيرة.",
+      "summaryAnswer": "B",
+      "summaryQuestion": "ينص فرض القياس النقدي على أن القوة الشرائية",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الأولى",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "متغيرة."
+    },
+    {
+      "id": "book-009",
+      "chapter": 1,
+      "question": "التكلفة التاريخية هي",
+      "options": [
+        {
+          "key": "A",
+          "text": "القيمة وقي"
+        },
+        {
+          "key": "B",
+          "text": "التكلفة الفعلية بتاريخ راء"
+        },
+        {
+          "key": "C",
+          "text": "القيمة العادلة"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "B",
+      "answerText": "التكلفة الفعلية بتاريخ راء",
+      "sourcePage": 3,
+      "sourcePageOptions": 3,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "التكلفة الفعلية بتاريخ الشراء.",
+      "summaryAnswer": "B",
+      "summaryQuestion": "التكلفة التاريخية هي",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الأولى",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "التكلفة الفعلية بتاريخ الشراء."
+    },
+    {
+      "id": "book-010",
+      "chapter": 1,
+      "question": "بحسب مبدأ المقابلة فإنه يتم مقابلة إيرادات الفترة بمصاريف",
+      "options": [
+        {
+          "key": "A",
+          "text": "نفس الفترة"
+        },
+        {
+          "key": "B",
+          "text": "الفترة السابقة"
+        },
+        {
+          "key": "C",
+          "text": "الفترة الالحقة"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "A",
+      "answerText": "نفس الفترة",
+      "sourcePage": 3,
+      "sourcePageOptions": 3,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswer": "B",
+      "summaryQuestion": "بحسب مبدا المقابلة فانه يتم مقابله إيرادات الفترة بمصاريف",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الأولى",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-011",
+      "chapter": 1,
+      "question": "بشكل عام، يجب أن تكون المعلومات الواردة في القوائم المالية",
+      "options": [
+        {
+          "key": "A",
+          "text": "موضوعية قابلة"
+        },
+        {
+          "key": "B",
+          "text": "تعتمد الت علىقدير"
+        },
+        {
+          "key": "C",
+          "text": "A + B"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "A",
+      "answerText": "موضوعية قابلة",
+      "sourcePage": 3,
+      "sourcePageOptions": 3,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "موضوعية قابلة للتحقق.",
+      "summaryAnswer": "A",
+      "summaryQuestion": "بشكل عام يجب أن تكون المعلومات الواردة في القوائم المالية",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الأولى",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "موضوعية قابلة للتحقق."
+    },
+    {
+      "id": "book-012",
+      "chapter": 1,
+      "question": "بحسب مبدأ الحيطة والحذر، يجب إظهار الأرباح",
+      "options": [
+        {
+          "key": "A",
+          "text": "المحققة"
+        },
+        {
+          "key": "B",
+          "text": "غير المحققة"
+        },
+        {
+          "key": "C",
+          "text": "A + B"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "A",
+      "answerText": "المحققة",
+      "sourcePage": 3,
+      "sourcePageOptions": 4,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "المحققة.",
+      "summaryAnswer": "A",
+      "summaryQuestion": "بحسب مبدأ الحيطة والحذر في المحاسبة يجب إظهار الأرباح",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الأولى",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "المحققة."
+    },
+    {
+      "id": "book-013",
+      "chapter": 1,
+      "question": "بحسب مبدأ الحيطة والحذر، يجب إظهار الخسائر غير المحققة",
+      "options": [
+        {
+          "key": "A",
+          "text": "المحققة"
+        },
+        {
+          "key": "B",
+          "text": "غير المحققة"
+        },
+        {
+          "key": "C",
+          "text": "A + B"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "A",
+      "answerText": "المحققة",
+      "sourcePage": 4,
+      "sourcePageOptions": 4,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "chapterTitle": "المحاضرة الأولى",
+      "type": "mcq",
+      "sourceDisagreement": {
+        "exerciseFileAnswer": "A",
+        "summaryFileAnswer": "C",
+        "summaryAnswerText": "المحققة والغير محققة",
+        "note": "ملف الأسئلة يضع العلامة الخضراء عند A، بينما الملخص يذكر «المحققة والغير محققة». راجع السؤال الأصلي قبل اعتماد الحل."
+      },
+      "formulaIds": [],
+      "explanation": ""
+    },
+    {
+      "id": "book-014",
+      "chapter": 1,
+      "question": "الأصول هي خاضعة لسيطرة المنشأة",
+      "options": [
+        {
+          "key": "A",
+          "text": "موارد اقتصادية"
+        },
+        {
+          "key": "B",
+          "text": "تعهدات"
+        },
+        {
+          "key": "C",
+          "text": "حقوق الغير على"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "A",
+      "answerText": "موارد اقتصادية",
+      "sourcePage": 4,
+      "sourcePageOptions": 4,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "موارد اقتصادية.",
+      "summaryAnswer": "A",
+      "summaryQuestion": "الأصول هي...............خاضعة لسيطرة المنشأة",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الأولى",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "موارد اقتصادية."
+    },
+    {
+      "id": "book-015",
+      "chapter": 1,
+      "question": "الالتزامات هي",
+      "options": [
+        {
+          "key": "A",
+          "text": "موارد اقتصادية"
+        },
+        {
+          "key": "B",
+          "text": "تعهدات اقتصادية"
+        },
+        {
+          "key": "C",
+          "text": "منافع اقتصادية"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "B",
+      "answerText": "تعهدات اقتصادية",
+      "sourcePage": 4,
+      "sourcePageOptions": 4,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "تعهدات اقتصادية.",
+      "summaryAnswer": "B",
+      "summaryQuestion": "الالتزامات هي",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الأولى",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "تعهدات اقتصادية."
+    },
+    {
+      "id": "book-016",
+      "chapter": 2,
+      "question": "يعبر عن المعادلة المحاسبية الأساسية باآلتي الأصول الأصول حقوق الأصول الالتزامات جميع الإجابات",
+      "options": [
+        {
+          "key": "A",
+          "text": "الأصول حقوق الملكية الالتزامات"
+        },
+        {
+          "key": "B",
+          "text": "الأصول الالتزامات حقوق الملكية"
+        },
+        {
+          "key": "C",
+          "text": "الأصول الالتزامات حقوق الملكية"
+        },
+        {
+          "key": "D",
+          "text": "جميع الإجابات + السابقة صحيحة"
+        }
+      ],
+      "answer": "C",
+      "answerText": "الأصول الالتزامات حقوق الملكية",
+      "sourcePage": 5,
+      "sourcePageOptions": 5,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "chapterTitle": "المحاضرة الثانية",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-017",
+      "chapter": 2,
+      "question": "يعبر عن حقوق الملكية باآلتي الأصول الأصول + القيمة الأصول",
+      "options": [
+        {
+          "key": "A",
+          "text": "الأصول الالتزامات"
+        },
+        {
+          "key": "B",
+          "text": "الأصول + الالتزامات"
+        },
+        {
+          "key": "C",
+          "text": "القيمة المتبقية + الأصول"
+        },
+        {
+          "key": "D",
+          "text": "الأصول الالتزامات"
+        }
+      ],
+      "answer": "D",
+      "answerText": "الأصول الالتزامات",
+      "sourcePage": 5,
+      "sourcePageOptions": 5,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "calculation",
+      "chapterTitle": "المحاضرة الثانية",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-018",
+      "chapter": 2,
+      "question": "رأس المال عبارة عن يساوي الالتزامات استثمار المالك يساوي الالتزامات يساوي الأصول",
+      "options": [
+        {
+          "key": "A",
+          "text": "استثمار المالك"
+        },
+        {
+          "key": "B",
+          "text": "يساوي الالتزامات"
+        },
+        {
+          "key": "C",
+          "text": "يساوي الأصول"
+        },
+        {
+          "key": "D",
+          "text": "يساوي الالتزامات"
+        }
+      ],
+      "answer": "A",
+      "answerText": "استثمار المالك",
+      "sourcePage": 5,
+      "sourcePageOptions": 5,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "chapterTitle": "المحاضرة الثانية",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-019",
+      "chapter": 2,
+      "question": "إذا تم سداد المصاريف نقدا فإن",
+      "options": [
+        {
+          "key": "A",
+          "text": "الأصول سوف تزداد"
+        },
+        {
+          "key": "B",
+          "text": "الالتزامات سوف تنخفض"
+        },
+        {
+          "key": "C",
+          "text": "حقوق الملكي سوف تزداد"
+        },
+        {
+          "key": "D",
+          "text": "ة الأصول سوف تنخفض"
+        }
+      ],
+      "answer": "D",
+      "answerText": "ة الأصول سوف تنخفض",
+      "sourcePage": 5,
+      "sourcePageOptions": 6,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswer": "B",
+      "summaryQuestion": "إذا تم سداد المصاريف نقدا فإن",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الثانية",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-020",
+      "chapter": 2,
+      "question": "تنخفض حقوق الملكية",
+      "options": [
+        {
+          "key": "A",
+          "text": "بالأصول"
+        },
+        {
+          "key": "B",
+          "text": "بالإيرادات"
+        },
+        {
+          "key": "C",
+          "text": "بالمصاريف"
+        },
+        {
+          "key": "D",
+          "text": "بالالتزامات"
+        }
+      ],
+      "answer": "C",
+      "answerText": "بالمصاريف",
+      "sourcePage": 6,
+      "sourcePageOptions": 6,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswer": "C",
+      "summaryQuestion": "تنخفض حقوق الملكية ب",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الثانية",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-021",
+      "chapter": 2,
+      "question": "تزداد حقوق الملكية",
+      "options": [
+        {
+          "key": "A",
+          "text": "بالمسحوبات"
+        },
+        {
+          "key": "B",
+          "text": "بالإيرادات"
+        },
+        {
+          "key": "C",
+          "text": "بالمصاريف"
+        },
+        {
+          "key": "D",
+          "text": "بالالتزامات"
+        }
+      ],
+      "answer": "B",
+      "answerText": "بالإيرادات",
+      "sourcePage": 6,
+      "sourcePageOptions": 6,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "الإيرادات.",
+      "summaryAnswer": "B",
+      "summaryQuestion": "تزداد حقوق الملكية ب",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الثانية",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "الإيرادات."
+    },
+    {
+      "id": "book-022",
+      "chapter": 2,
+      "question": "في 30/6/2017 كان لدى مشروع ويك إيند أصول بمبلغ 100,000 وحقوق ملكية بمبلغ 60,000. ما قيمة الالتزامات؟",
+      "options": [
+        {
+          "key": "A",
+          "text": "40,000"
+        },
+        {
+          "key": "B",
+          "text": "60,000"
+        },
+        {
+          "key": "C",
+          "text": "100,000"
+        },
+        {
+          "key": "D",
+          "text": "160,000"
+        }
+      ],
+      "answer": "A",
+      "answerText": "40,000",
+      "sourcePage": 6,
+      "sourcePageOptions": 6,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "calculation",
+      "chapterTitle": "المحاضرة الثانية",
+      "type": "mcq",
+      "formulaIds": [
+        "L01"
+      ]
+    },
+    {
+      "id": "book-023",
+      "chapter": 2,
+      "question": "إذا ازدادت الالتزامات بمبلغ 9,000 خلال فترة زمنية محددة وانخفضت حقوق الملكية بمبلغ 25,000 خلال الفترة نفسها، فكيف يتغير إجمالي الأصول؟",
+      "options": [],
+      "answer": null,
+      "answerText": "ينخفض إجمالي الأصول بمقدار 16,000.",
+      "sourcePage": 6,
+      "sourcePageOptions": 6,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "calculation",
+      "chapterTitle": "المحاضرة الثانية",
+      "type": "recall",
+      "formulaIds": [
+        "L01"
+      ],
+      "explanation": "بحسب المعادلة المحاسبية الأساسية، التغير في الأصول يساوي مجموع التغير في الالتزامات وحقوق الملكية: +9,000 − 25,000 = −16,000."
+    },
+    {
+      "id": "book-024",
+      "chapter": 2,
+      "question": "إذا انخفضت الالتزامات بمبلغ 30,000 وانخفضت حقوق الملكية بمبلغ 15,000 خلال الفترة، فبمقدار كم يتغير إجمالي الأصول؟",
+      "options": [
+        {
+          "key": "A",
+          "text": "45,000 انخفاض"
+        },
+        {
+          "key": "B",
+          "text": "15,000 انخفاض"
+        },
+        {
+          "key": "C",
+          "text": "15,000 زيادة"
+        },
+        {
+          "key": "D",
+          "text": "45,000 زيادة"
+        }
+      ],
+      "answer": "A",
+      "answerText": "45,000 انخفاض",
+      "sourcePage": 6,
+      "sourcePageOptions": 6,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "calculation",
+      "chapterTitle": "المحاضرة الثانية",
+      "type": "mcq",
+      "formulaIds": [
+        "L01"
+      ]
+    },
+    {
+      "id": "book-025",
+      "chapter": 2,
+      "question": "إذا انخفضت الالتزامات بمبلغ 60,000 وازدادت حقوق الملكية بمبلغ 30,000 خلال الفترة، فبمقدار كم يتغير إجمالي الأصول؟",
+      "options": [
+        {
+          "key": "A",
+          "text": "90,000 انخفاض"
+        },
+        {
+          "key": "B",
+          "text": "30,000 انخفاض"
+        },
+        {
+          "key": "C",
+          "text": "30,000 زيادة"
+        },
+        {
+          "key": "D",
+          "text": "90,000 زيادة"
+        }
+      ],
+      "answer": "B",
+      "answerText": "30,000 انخفاض",
+      "sourcePage": 7,
+      "sourcePageOptions": 7,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "calculation",
+      "chapterTitle": "المحاضرة الثانية",
+      "type": "mcq",
+      "formulaIds": [
+        "L01"
+      ]
+    },
+    {
+      "id": "book-026",
+      "chapter": 3,
+      "question": "عر ف الفكر المحاسبي عدة نظم لتسجيل القيد المحاسبي منها",
+      "options": [
+        {
+          "key": "A",
+          "text": "القيد المفر د"
+        },
+        {
+          "key": "B",
+          "text": "القيد المزدو ج"
+        },
+        {
+          "key": "C",
+          "text": "A + B"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "C",
+      "answerText": "A + B",
+      "sourcePage": 8,
+      "sourcePageOptions": 8,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "القيد المفرد والقيد المزدوج.",
+      "summaryAnswer": "C",
+      "summaryQuestion": "عرف الفكر المحاسبي عدة مظم لتسجيل القيد المحاسبي منها",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الثالثة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "القيد المفرد والقيد المزدوج."
+    },
+    {
+      "id": "book-027",
+      "chapter": 3,
+      "question": "هناك حسابات عدة في المحاسبة هي",
+      "options": [
+        {
+          "key": "A",
+          "text": "الأصول والمصروفات"
+        },
+        {
+          "key": "B",
+          "text": "الخصوم و الإيراد"
+        },
+        {
+          "key": "C",
+          "text": "ات A + B"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "C",
+      "answerText": "ات A + B",
+      "sourcePage": 8,
+      "sourcePageOptions": 8,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "الأصول والمصروفات والخصوم والإيرادات.",
+      "summaryAnswer": "C",
+      "summaryQuestion": "هناك حسابات عدة في المحاسبة هي",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الثالثة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "الأصول والمصروفات والخصوم والإيرادات."
+    },
+    {
+      "id": "book-028",
+      "chapter": 3,
+      "question": "بلغت حقوق الملكية آخر الفترة لمنشأة ما 150,000، بينما كانت حقوق الملكية أول الفترة 100,000، وبلغت المسحوبات النقدية خلال الفترة 10,000. فما صافي ربح الفترة؟",
+      "options": [
+        {
+          "key": "A",
+          "text": "60,000"
+        },
+        {
+          "key": "B",
+          "text": "50,000"
+        },
+        {
+          "key": "C",
+          "text": "140,000"
+        },
+        {
+          "key": "D",
+          "text": "90,000"
+        }
+      ],
+      "answer": "A",
+      "answerText": "60,000",
+      "sourcePage": 8,
+      "sourcePageOptions": 8,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "calculation",
+      "chapterTitle": "المحاضرة الثالثة",
+      "type": "mcq",
+      "formulaIds": [
+        "L18"
+      ]
+    },
+    {
+      "id": "book-029",
+      "chapter": 3,
+      "question": "بلغت حقوق الملكية آخر الفترة لمنشأة ما 200,000، وزيد رأس المال خلال الفترة بمبلغ 50,000، وبلغت المسحوبات الشخصية 20,000. فإذا كان رأس المال أول الفترة 150,000، فما نتيجة أعمال الفترة؟",
+      "options": [
+        {
+          "key": "A",
+          "text": "50,000 ربح"
+        },
+        {
+          "key": "B",
+          "text": "70,000 ربح"
+        },
+        {
+          "key": "C",
+          "text": "20,000 خسارة"
+        },
+        {
+          "key": "D",
+          "text": "20,000 ربح"
+        }
+      ],
+      "answer": "D",
+      "answerText": "20,000 ربح",
+      "sourcePage": 8,
+      "sourcePageOptions": 8,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "calculation",
+      "chapterTitle": "المحاضرة الثالثة",
+      "type": "mcq",
+      "formulaIds": [
+        "L18"
+      ],
+      "explanation": "بتطبيق صيغة نتيجة أعمال الفترة: 200,000 − 150,000 − 50,000 + 20,000 = 20,000 ربح.",
+      "sourceDisagreement": {
+        "exerciseFileAnswer": "C",
+        "calculatedAnswer": "D",
+        "note": "العلامة الخضراء في ملف الأسئلة تشير إلى C (20,000 خسارة)، لكن تطبيق صيغة نتيجة أعمال الفترة على الأرقام المعطاة يعطي 20,000 ربح، أي الخيار D. اعتمدنا نتيجة الحساب وأبقينا هذا التنبيه للمراجعة."
+      }
+    },
+    {
+      "id": "book-030",
+      "chapter": 3,
+      "question": "بلغ رأس المال أول الفترة 100,000، وتم تخفيض رأس المال في منتصف الفترة بمبلغ 25,000، وبلغت المسحوبات الشخصية 15,000. فإذا كانت حقوق الملكية آخر الفترة 140,000، فما نتيجة أعمال الفترة؟",
+      "options": [
+        {
+          "key": "A",
+          "text": "40,000 ربح"
+        },
+        {
+          "key": "B",
+          "text": "55,000 ربح"
+        },
+        {
+          "key": "C",
+          "text": "75,000 خسارة"
+        },
+        {
+          "key": "D",
+          "text": "80,000 ربح"
+        }
+      ],
+      "answer": "D",
+      "answerText": "80,000 ربح",
+      "sourcePage": 9,
+      "sourcePageOptions": 9,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "calculation",
+      "chapterTitle": "المحاضرة الثالثة",
+      "type": "mcq",
+      "formulaIds": [
+        "L18"
+      ]
+    },
+    {
+      "id": "book-031",
+      "chapter": 3,
+      "question": "يمكن تقسيم الحسابات في المحاسبة إلى حسابات",
+      "options": [
+        {
+          "key": "A",
+          "text": "شخصية"
+        },
+        {
+          "key": "B",
+          "text": "حقيقية"
+        },
+        {
+          "key": "C",
+          "text": "وهمية اسمية"
+        },
+        {
+          "key": "D",
+          "text": "كل ما سبق"
+        }
+      ],
+      "answer": "D",
+      "answerText": "كل ما سبق",
+      "sourcePage": 9,
+      "sourcePageOptions": 9,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "كل ما سبق (شخصية و حقيقية و وهمية).",
+      "summaryAnswer": "D",
+      "summaryQuestion": "يمكن تقسيم الحسابات في المحاسبة إلى حسابات",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الثالثة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "كل ما سبق (شخصية و حقيقية و وهمية)."
+    },
+    {
+      "id": "book-032",
+      "chapter": 3,
+      "question": "مكونات حقوق الملكية هي رأس المال أول تعديالت رأس المسحوبات ونتائج",
+      "options": [
+        {
+          "key": "A",
+          "text": "رأس المال أول الفترة"
+        },
+        {
+          "key": "B",
+          "text": "تعديالت رأس المال خلال الفترة"
+        },
+        {
+          "key": "C",
+          "text": "المسحوبات أعمال الفترة"
+        },
+        {
+          "key": "D",
+          "text": "ونتائج كل ما سبق"
+        }
+      ],
+      "answer": "D",
+      "answerText": "ونتائج كل ما سبق",
+      "sourcePage": 9,
+      "sourcePageOptions": 9,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "chapterTitle": "المحاضرة الثالثة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-033",
+      "chapter": 3,
+      "question": "سحب نقدي لالستعمال الشخصي يترتب عليه تخفيض زيادة المسحوبات",
+      "options": [
+        {
+          "key": "A",
+          "text": "تخفيض الصندوق"
+        },
+        {
+          "key": "B",
+          "text": "زيادة المسحوبات الشخصية"
+        },
+        {
+          "key": "C",
+          "text": "A + B"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "C",
+      "answerText": "A + B",
+      "sourcePage": 9,
+      "sourcePageOptions": 9,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "chapterTitle": "المحاضرة الثالثة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-034",
+      "chapter": 3,
+      "question": "زيادة أصل ما، يسجل في الطرف من القيد المحاسبي",
+      "options": [
+        {
+          "key": "A",
+          "text": "المدين"
+        },
+        {
+          "key": "B",
+          "text": "الدائن"
+        },
+        {
+          "key": "C",
+          "text": "ال يسجل أبدا"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "A",
+      "answerText": "المدين",
+      "sourcePage": 9,
+      "sourcePageOptions": 9,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "المدين.",
+      "summaryAnswer": "A",
+      "summaryQuestion": "زيادة أصل ما يسجل في الطرف.........من القيد المحاسبي",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الثالثة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "المدين."
+    },
+    {
+      "id": "book-035",
+      "chapter": 3,
+      "question": "نقصان أصل يسجل في الطرف من القيد المحاسبي",
+      "options": [
+        {
+          "key": "A",
+          "text": "المدين"
+        },
+        {
+          "key": "B",
+          "text": "الدائن"
+        },
+        {
+          "key": "C",
+          "text": "ال يسجل أبدا"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "B",
+      "answerText": "الدائن",
+      "sourcePage": 9,
+      "sourcePageOptions": 10,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "الدائن.",
+      "summaryAnswer": "B",
+      "summaryQuestion": "نقصان أصل ما يسجل في الطرف.........من القيد المحاسبي",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الثالثة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "الدائن."
+    },
+    {
+      "id": "book-036",
+      "chapter": 3,
+      "question": "زيادة التزام يسجل في الطرف من القيد المحاسبي",
+      "options": [
+        {
+          "key": "A",
+          "text": "المدين"
+        },
+        {
+          "key": "B",
+          "text": "الدائن"
+        },
+        {
+          "key": "C",
+          "text": "ال يسجل أبدا"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "B",
+      "answerText": "الدائن",
+      "sourcePage": 10,
+      "sourcePageOptions": 10,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "الدائن.",
+      "summaryAnswer": "B",
+      "summaryQuestion": "زيادة التزام ما يسجل في الطرف.........من القيد المحاسبي",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الثالثة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "الدائن."
+    },
+    {
+      "id": "book-037",
+      "chapter": 3,
+      "question": "نقصان التزام يسجل في الطرف من القيد المحاسبي",
+      "options": [
+        {
+          "key": "A",
+          "text": "المدين"
+        },
+        {
+          "key": "B",
+          "text": "الدائن"
+        },
+        {
+          "key": "C",
+          "text": "ال يسجل أبدا"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "A",
+      "answerText": "المدين",
+      "sourcePage": 10,
+      "sourcePageOptions": 10,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "المدين.",
+      "summaryAnswer": "A",
+      "summaryQuestion": "نقصان التزام ما يسجل في الطرف.........من القيد المحاسبي",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الثالثة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "المدين."
+    },
+    {
+      "id": "book-038",
+      "chapter": 3,
+      "question": "عند تأسيس النشاط التجاري يجعل رأس المال دوما",
+      "options": [
+        {
+          "key": "A",
+          "text": "مدينا"
+        },
+        {
+          "key": "B",
+          "text": "دائنا"
+        },
+        {
+          "key": "C",
+          "text": "ال يسجل قيد"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "B",
+      "answerText": "دائنا",
+      "sourcePage": 10,
+      "sourcePageOptions": 10,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswer": "B",
+      "summaryQuestion": "عند تأسيس النشاط التجاري يجعل رأس المال دوما",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الثالثة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-039",
+      "chapter": 3,
+      "question": "عند السداد النقدي للمور د أو ألي مصروف آخر يكون حساب الصندوق",
+      "options": [
+        {
+          "key": "A",
+          "text": "مدينا"
+        },
+        {
+          "key": "B",
+          "text": "دائنا"
+        },
+        {
+          "key": "C",
+          "text": "ال يسجل قيد"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "B",
+      "answerText": "دائنا",
+      "sourcePage": 10,
+      "sourcePageOptions": 10,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswer": "A",
+      "summaryQuestion": "عند السداد النقدي للمورد أو ألي مصروف آخر يكون حساب الصندوق",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الثالثة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-040",
+      "chapter": 3,
+      "question": "المقبوضات النقدية من قبل المنشأة تجعل حساب الصندوق",
+      "options": [
+        {
+          "key": "A",
+          "text": "مدينا"
+        },
+        {
+          "key": "B",
+          "text": "دائنا"
+        },
+        {
+          "key": "C",
+          "text": "ال يسجل قيد"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "A",
+      "answerText": "مدينا",
+      "sourcePage": 10,
+      "sourcePageOptions": 10,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswer": "A",
+      "summaryQuestion": "المقبوضات النقدية من قبل المنشأة تجعل حساب الصندوق",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الثالثة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-041",
+      "chapter": 3,
+      "question": "عند الشراء اآلجل للبضاعة من قبل المنشأة يكون الطرف الدائن",
+      "options": [
+        {
+          "key": "A",
+          "text": "الصندوق"
+        },
+        {
+          "key": "B",
+          "text": "الز بون"
+        },
+        {
+          "key": "C",
+          "text": "المورد"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "C",
+      "answerText": "المورد",
+      "sourcePage": 10,
+      "sourcePageOptions": 10,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "المورد.",
+      "summaryAnswer": "C",
+      "summaryQuestion": "عند الشراء اآلجل للبضاعة من قبل المنشأة يكون الطرف الدائن",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الثالثة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "المورد."
+    },
+    {
+      "id": "book-042",
+      "chapter": 3,
+      "question": "عند البيع اآلجل للبضاعة يكون الطرف المدين",
+      "options": [
+        {
+          "key": "A",
+          "text": "الصندوق"
+        },
+        {
+          "key": "B",
+          "text": "الز بون"
+        },
+        {
+          "key": "C",
+          "text": "المورد"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "B",
+      "answerText": "الز بون",
+      "sourcePage": 10,
+      "sourcePageOptions": 11,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "الزبون.",
+      "summaryAnswer": "B",
+      "summaryQuestion": "عند البيع اآلجل للبضاعة يكون الطرف المدين",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الثالثة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "الزبون."
+    },
+    {
+      "id": "book-043",
+      "chapter": 3,
+      "question": "تحرير كمبيالة سند أذني على المنشأة لصالح المورد هي",
+      "options": [
+        {
+          "key": "A",
+          "text": "أوراق قبض"
+        },
+        {
+          "key": "B",
+          "text": "أو راق دفع"
+        },
+        {
+          "key": "C",
+          "text": "أو راق مالية"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "B",
+      "answerText": "أو راق دفع",
+      "sourcePage": 11,
+      "sourcePageOptions": 11,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "أوراق دفع.",
+      "summaryAnswer": "B",
+      "summaryQuestion": "تحرير كمبيالة (سند أذني) على المنشأة لصالح المورد هي",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الثالثة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "أوراق دفع."
+    },
+    {
+      "id": "book-044",
+      "chapter": 3,
+      "question": "عند تحرير كمبيالة من قبل الز بون لصالح المنشأة هي",
+      "options": [
+        {
+          "key": "A",
+          "text": "أوراق قبض"
+        },
+        {
+          "key": "B",
+          "text": "أو راق دفع"
+        },
+        {
+          "key": "C",
+          "text": "أو راق مالية"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "A",
+      "answerText": "أوراق قبض",
+      "sourcePage": 11,
+      "sourcePageOptions": 11,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "أوراق قبض.",
+      "summaryAnswer": "A",
+      "summaryQuestion": "عند تحرير كمبيالة من قبل الزبون لصالح المنشأة هي",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الثالثة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "أوراق قبض."
+    },
+    {
+      "id": "book-045",
+      "chapter": 3,
+      "question": "إن الكمبيالة تعتبر لحساب المورد الز بون",
+      "options": [
+        {
+          "key": "A",
+          "text": "زيادة"
+        },
+        {
+          "key": "B",
+          "text": "تخفيض"
+        },
+        {
+          "key": "C",
+          "text": "الت عديمةأثير"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "B",
+      "answerText": "تخفيض",
+      "sourcePage": 11,
+      "sourcePageOptions": 11,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "chapterTitle": "المحاضرة الثالثة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-046",
+      "chapter": 3,
+      "question": "إن عملية شراء البضاعة المشتريات تعتبر زيادة في كمية البضاعة لدى المنشأة لذلك هي ذات طبيعة",
+      "options": [
+        {
+          "key": "A",
+          "text": "طبيعة مدينة"
+        },
+        {
+          "key": "B",
+          "text": "دائنة"
+        },
+        {
+          "key": "C",
+          "text": "ليس لها طبيعة"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "A",
+      "answerText": "طبيعة مدينة",
+      "sourcePage": 11,
+      "sourcePageOptions": 11,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "مدينة.",
+      "summaryAnswer": "A",
+      "summaryQuestion": "عمليه شراء البضاعه (المشتريات) تعتبر زيادة في كمية البضاعه لدى المنشأة لذلك هي ذات طبيعه",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الثالثة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "مدينة."
+    },
+    {
+      "id": "book-047",
+      "chapter": 3,
+      "question": "عملية بيع البضاعة المبيعات تعتبر نقصانا في كمية البضاعة لدى المنشأة لذلك هي ذات طبيعة",
+      "options": [
+        {
+          "key": "A",
+          "text": "مدينة"
+        },
+        {
+          "key": "B",
+          "text": "دائنة"
+        },
+        {
+          "key": "C",
+          "text": "ليس لها طبيعة"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "B",
+      "answerText": "دائنة",
+      "sourcePage": 11,
+      "sourcePageOptions": 11,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "دائنة.",
+      "summaryAnswer": "B",
+      "summaryQuestion": "ان عمليه بيع البضاعه (المبيعات) تعتبر نقصان في كمية البضاعه لدى المنشأة لذلك هي ذات طبيعه",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الثالثة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "دائنة."
+    },
+    {
+      "id": "book-048",
+      "chapter": 3,
+      "question": "عند شراء أي أصل ثابت نقدا، يجعل حساب الأصل وحساب الصندوق",
+      "options": [
+        {
+          "key": "A",
+          "text": "دائن دائن"
+        },
+        {
+          "key": "B",
+          "text": "مدين دائن"
+        },
+        {
+          "key": "C",
+          "text": "دائن مدين"
+        },
+        {
+          "key": "D",
+          "text": "مدين مدين"
+        }
+      ],
+      "answer": "B",
+      "answerText": "مدين دائن",
+      "sourcePage": 11,
+      "sourcePageOptions": 11,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "مدين \\ دائن.",
+      "summaryAnswer": "B",
+      "summaryQuestion": "عند شراء أي أصل ثابت نقدا يجعل حساب الأصل.....وحساب الصندوق",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الثالثة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "مدين \\ دائن."
+    },
+    {
+      "id": "book-049",
+      "chapter": 3,
+      "question": "عند بيع أي أصل ثابت بشيك بغض النظر عن نتيجة البيع فيما إذا كانت ربحا أم خسارة، يجعل حساب الأصل و حساب المصرف",
+      "options": [
+        {
+          "key": "A",
+          "text": "حساب الأصل دائن دائن"
+        },
+        {
+          "key": "B",
+          "text": "و حساب المصرف مدين دائن"
+        },
+        {
+          "key": "C",
+          "text": "دائن مدين"
+        },
+        {
+          "key": "D",
+          "text": "مدين مدين"
+        }
+      ],
+      "answer": "C",
+      "answerText": "دائن مدين",
+      "sourcePage": 12,
+      "sourcePageOptions": 12,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "calculation",
+      "chapterTitle": "المحاضرة الثالثة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-050",
+      "chapter": 3,
+      "question": "عند شراء بضاعة على الحساب يجعل حساب مدينا وحساب دائنا الجرد النهائي المشتريات المورد المشتريات",
+      "options": [
+        {
+          "key": "A",
+          "text": "المشتريات الصندوق"
+        },
+        {
+          "key": "B",
+          "text": "المورد المشتريات"
+        },
+        {
+          "key": "C",
+          "text": "المشتريات المورد"
+        },
+        {
+          "key": "D",
+          "text": "المشتريات الز بون"
+        }
+      ],
+      "answer": "C",
+      "answerText": "المشتريات المورد",
+      "sourcePage": 12,
+      "sourcePageOptions": 12,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "chapterTitle": "المحاضرة الثالثة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-051",
+      "chapter": 3,
+      "question": "عند بيع البضاعة نقدا، يجعل حساب مدينا وحساب دائنا الجرد النهائي",
+      "options": [
+        {
+          "key": "A",
+          "text": "الصندوق"
+        },
+        {
+          "key": "B",
+          "text": "المورد"
+        },
+        {
+          "key": "C",
+          "text": "المبيعات المورد"
+        },
+        {
+          "key": "D",
+          "text": "الز بون المبيعات"
+        }
+      ],
+      "answer": "A",
+      "answerText": "الصندوق",
+      "sourcePage": 12,
+      "sourcePageOptions": 12,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "chapterTitle": "المحاضرة الثالثة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-052",
+      "chapter": 4,
+      "question": "مجموع الأرصدة المدينة",
+      "options": [
+        {
+          "key": "A",
+          "text": "131000"
+        },
+        {
+          "key": "B",
+          "text": "216000"
+        },
+        {
+          "key": "C",
+          "text": "91000"
+        },
+        {
+          "key": "D",
+          "text": "116000"
+        }
+      ],
+      "answer": "A",
+      "answerText": "131000",
+      "sourcePage": 13,
+      "sourcePageOptions": 13,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "chapterTitle": "المحاضرة الرابعة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-053",
+      "chapter": 4,
+      "question": "صافي الربح في قائمة الدخل",
+      "options": [
+        {
+          "key": "A",
+          "text": "30000"
+        },
+        {
+          "key": "B",
+          "text": "35000"
+        },
+        {
+          "key": "C",
+          "text": "38000"
+        },
+        {
+          "key": "D",
+          "text": "42000"
+        }
+      ],
+      "answer": "B",
+      "answerText": "35000",
+      "sourcePage": 13,
+      "sourcePageOptions": 13,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "calculation",
+      "summaryAnswerText": "صافي الربح = الإيرادات – المصروفات = )50,000-85,000",
+      "summaryAnswer": "B",
+      "summaryQuestion": "صافي الربح في قائمة الدخل( 35,000",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الرابعة",
+      "type": "mcq",
+      "formulaIds": [
+        "L02"
+      ],
+      "explanation": "صافي الربح = الإيرادات – المصروفات = )50,000-85,000"
+    },
+    {
+      "id": "book-054",
+      "chapter": 4,
+      "question": "قيمة إجمالي الأصول في الميزانية",
+      "options": [
+        {
+          "key": "A",
+          "text": "61000"
+        },
+        {
+          "key": "B",
+          "text": "60000"
+        },
+        {
+          "key": "C",
+          "text": "66000"
+        },
+        {
+          "key": "D",
+          "text": "65000"
+        }
+      ],
+      "answer": "C",
+      "answerText": "66000",
+      "sourcePage": 13,
+      "sourcePageOptions": 13,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "calculation",
+      "summaryAnswerText": "النقدية +المعدات)",
+      "summaryAnswer": "C",
+      "summaryQuestion": "قيمة إجمالي الأصول في الميزانية هو( 66,000",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الرابعة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "النقدية +المعدات)"
+    },
+    {
+      "id": "book-055",
+      "chapter": 4,
+      "question": "قيمة إجمالي الالتزامات",
+      "options": [
+        {
+          "key": "A",
+          "text": "61000"
+        },
+        {
+          "key": "B",
+          "text": "65000"
+        },
+        {
+          "key": "C",
+          "text": "40000"
+        },
+        {
+          "key": "D",
+          "text": "4000"
+        }
+      ],
+      "answer": "D",
+      "answerText": "4000",
+      "sourcePage": 13,
+      "sourcePageOptions": 13,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "calculation",
+      "summaryAnswerText": "الرواتب المستحقة)",
+      "summaryAnswer": "D",
+      "summaryQuestion": "قيمة إجمالي الالتزامات هو( 4,000",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الرابعة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "الرواتب المستحقة)"
+    },
+    {
+      "id": "book-056",
+      "chapter": 4,
+      "question": "قيمة إجمالي حقوق الملكية",
+      "options": [
+        {
+          "key": "A",
+          "text": "62000"
+        },
+        {
+          "key": "B",
+          "text": "66000"
+        },
+        {
+          "key": "C",
+          "text": "65000"
+        },
+        {
+          "key": "D",
+          "text": "60000"
+        }
+      ],
+      "answer": "A",
+      "answerText": "62000",
+      "sourcePage": 13,
+      "sourcePageOptions": 14,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "calculation",
+      "summaryAnswerText": "حقوق الملكية = الأصول -الالتزامات = ) 4,000 - 66,000",
+      "summaryAnswer": "A",
+      "summaryQuestion": "قيمة إجمالي حقوق الملكية( 62,000",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الرابعة",
+      "type": "mcq",
+      "formulaIds": [
+        "L01"
+      ],
+      "explanation": "حقوق الملكية = الأصول -الالتزامات = ) 4,000 - 66,000"
+    },
+    {
+      "id": "book-057",
+      "chapter": 4,
+      "question": "قيمة إجمالي الأصول",
+      "options": [
+        {
+          "key": "A",
+          "text": "526600"
+        },
+        {
+          "key": "B",
+          "text": "526000"
+        },
+        {
+          "key": "C",
+          "text": "520600"
+        },
+        {
+          "key": "D",
+          "text": "525000"
+        }
+      ],
+      "answer": "A",
+      "answerText": "526600",
+      "sourcePage": 14,
+      "sourcePageOptions": 14,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "calculation",
+      "chapterTitle": "المحاضرة الرابعة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-058",
+      "chapter": 4,
+      "question": "قيمة رأس المال",
+      "options": [
+        {
+          "key": "A",
+          "text": "430000"
+        },
+        {
+          "key": "B",
+          "text": "439000"
+        },
+        {
+          "key": "C",
+          "text": "435000"
+        },
+        {
+          "key": "D",
+          "text": "436000"
+        }
+      ],
+      "answer": "B",
+      "answerText": "439000",
+      "sourcePage": 14,
+      "sourcePageOptions": 14,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "calculation",
+      "chapterTitle": "المحاضرة الرابعة",
+      "type": "mcq",
+      "formulaIds": [
+        "L01"
+      ]
+    },
+    {
+      "id": "book-059",
+      "chapter": 4,
+      "question": "إجمالي قيمة الالتزامات",
+      "options": [
+        {
+          "key": "A",
+          "text": "87000"
+        },
+        {
+          "key": "B",
+          "text": "86000"
+        },
+        {
+          "key": "C",
+          "text": "87600"
+        },
+        {
+          "key": "D",
+          "text": "87500"
+        }
+      ],
+      "answer": "C",
+      "answerText": "87600",
+      "sourcePage": 14,
+      "sourcePageOptions": 14,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "calculation",
+      "summaryAnswerText": "الدائنون +قرض مصرفي +أوراق دفع )",
+      "summaryAnswer": "C",
+      "summaryQuestion": "جمالي قيمة الالتزامات ( 87,600",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الرابعة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "الدائنون +قرض مصرفي +أوراق دفع )"
+    },
+    {
+      "id": "book-060",
+      "chapter": 4,
+      "question": "أي من الت ال الي يعد من الأصول؟",
+      "options": [
+        {
+          "key": "A",
+          "text": "الأراضي"
+        },
+        {
+          "key": "B",
+          "text": "اآلالت"
+        },
+        {
+          "key": "C",
+          "text": "النقدية"
+        },
+        {
+          "key": "D",
+          "text": "حقوق الملكية"
+        }
+      ],
+      "answer": "D",
+      "answerText": "حقوق الملكية",
+      "sourcePage": 14,
+      "sourcePageOptions": 14,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "حقوق الملكية.",
+      "summaryAnswer": "D",
+      "summaryQuestion": "أي من التالي ال يعد من الأصول",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الرابعة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "حقوق الملكية."
+    },
+    {
+      "id": "book-061",
+      "chapter": 4,
+      "question": "أي من اآلتي يندرج ضمن تعريف الالتزامات؟",
+      "options": [
+        {
+          "key": "A",
+          "text": "النقدية"
+        },
+        {
+          "key": "B",
+          "text": "المدينون"
+        },
+        {
+          "key": "C",
+          "text": "الضرائب المستحقة"
+        },
+        {
+          "key": "D",
+          "text": "الأثاث"
+        }
+      ],
+      "answer": "C",
+      "answerText": "الضرائب المستحقة",
+      "sourcePage": 14,
+      "sourcePageOptions": 14,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "الضرائب المستحقة.",
+      "summaryAnswer": "C",
+      "summaryQuestion": "أي من التالي يندرج ضمن تعريف الالتزامات",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الرابعة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "الضرائب المستحقة."
+    },
+    {
+      "id": "book-062",
+      "chapter": 5,
+      "question": "الطريقة غير الصحيحة لتصحيح القيود المحاسبية الخاطئة د القيد عكس القي مقارنة الخاطىء الخاطئ مع القيد القيد",
+      "options": [
+        {
+          "key": "A",
+          "text": "عكس القيد الخاطىء المدين مكان الد ائن والدائن"
+        },
+        {
+          "key": "B",
+          "text": "حذف القيد الخطأ"
+        },
+        {
+          "key": "C",
+          "text": "مقارنة القيد الخاطئ مع القيد الصحيح إوجراء القيد الصحيح"
+        },
+        {
+          "key": "D",
+          "text": "تصحيحه بصورة فورية عند اكتشافه"
+        }
+      ],
+      "answer": "B",
+      "answerText": "حذف القيد الخطأ",
+      "sourcePage": 15,
+      "sourcePageOptions": 15,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "chapterTitle": "المحاضرة الخامسة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-063",
+      "chapter": 5,
+      "question": "اشتر ى فندق أثاث على الحساب بمبلغ 750 وسجل بصورة خاطئة المبلغ في حساب المعدات بمبلغ 700 ل س والدائنون 700 وتم تسجيل وترحيل القيود بصورة خاطئة ما هو القيد الصحيح؟ 750 من 750 من 750 من ح 750 من ح الأثاث الأثاث ح الأثاث ح الأثاث",
+      "options": [
+        {
+          "key": "A",
+          "text": "700 ل س والدائنون 750 من ح الأثاث"
+        },
+        {
+          "key": "B",
+          "text": "700 وتم تسجيل وترحيل 750 من ح الأثاث"
+        },
+        {
+          "key": "C",
+          "text": "القيود بصورة خاطئة ما 750 من ح الأثاث"
+        },
+        {
+          "key": "D",
+          "text": "هو القيد الصحيح؟ 750 من ح الأثاث"
+        }
+      ],
+      "answer": "A",
+      "answerText": "700 ل س والدائنون 750 من ح الأثاث",
+      "sourcePage": 15,
+      "sourcePageOptions": 15,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "calculation",
+      "chapterTitle": "المحاضرة الخامسة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-064",
+      "chapter": 5,
+      "question": "قدم فندق الضيافة خدمات إيواء على الحساب إلى النزيل فؤاد بمبلغ 7,200 ليرة سورية، وسجل المحاسب العملية بصورة خاطئة بمبلغ 2,700. ما القيد المختصر لتصحيح العملية السابقة؟",
+      "options": [
+        {
+          "key": "A",
+          "text": "7,200 من ح/ الإيرادات إلى ح/ المدينون فؤاد"
+        },
+        {
+          "key": "B",
+          "text": "7,200 من ح/ المدينون فؤاد إلى ح/ الإيرادات"
+        },
+        {
+          "key": "C",
+          "text": "4,500 من ح/ المدينون فؤاد إلى ح/ الإيرادات"
+        },
+        {
+          "key": "D",
+          "text": "4,500 من ح/ الإيرادات إلى ح/ المدينون فؤاد"
+        }
+      ],
+      "answer": "A",
+      "answerText": "7,200 من ح/ الإيرادات إلى ح/ المدينون فؤاد",
+      "sourcePage": 16,
+      "sourcePageOptions": 16,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "chapterTitle": "المحاضرة الخامسة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-065",
+      "chapter": 6,
+      "question": "الخصم الممنوح هو",
+      "options": [
+        {
+          "key": "A",
+          "text": "ربح للمنشأة"
+        },
+        {
+          "key": "B",
+          "text": "خسارة للمنشأة"
+        },
+        {
+          "key": "C",
+          "text": "ربح للز بون"
+        },
+        {
+          "key": "D",
+          "text": "B + C"
+        }
+      ],
+      "answer": "D",
+      "answerText": "B + C",
+      "sourcePage": 17,
+      "sourcePageOptions": 17,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "خسارة للمشأة",
+      "summaryAnswer": "B",
+      "summaryQuestion": "الخصم الممنوح هو",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة السادسة",
+      "type": "mcq",
+      "sourceDisagreement": {
+        "exerciseFileAnswer": "D",
+        "summaryFileAnswer": "B",
+        "summaryAnswerText": "خسارة للمنشأة",
+        "note": "يوجد اختلاف بين طريقة وضع الإجابة في الملفين لهذا السؤال؛ راجع الخيار المركب في ملف الأسئلة والجواب النصي في الملخص."
+      },
+      "formulaIds": [],
+      "explanation": "خسارة للمشأة"
+    },
+    {
+      "id": "book-066",
+      "chapter": 6,
+      "question": "الخصم المكتسب هو",
+      "options": [
+        {
+          "key": "A",
+          "text": "ربح للمنشأة"
+        },
+        {
+          "key": "B",
+          "text": "خسارة للمنشأة"
+        },
+        {
+          "key": "C",
+          "text": "خسارة للمور د"
+        },
+        {
+          "key": "D",
+          "text": "A + C"
+        }
+      ],
+      "answer": "D",
+      "answerText": "A + C",
+      "sourcePage": 17,
+      "sourcePageOptions": 17,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "ربح للمنشأة.",
+      "summaryAnswer": "A",
+      "summaryQuestion": "الخصم المكتسب هو",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة السادسة",
+      "type": "mcq",
+      "sourceDisagreement": {
+        "exerciseFileAnswer": "D",
+        "summaryFileAnswer": "A",
+        "summaryAnswerText": "ربح للمنشأة",
+        "note": "يوجد اختلاف بين طريقة وضع الإجابة في الملفين لهذا السؤال؛ راجع الخيار المركب في ملف الأسئلة والجواب النصي في الملخص."
+      },
+      "formulaIds": [],
+      "explanation": "ربح للمنشأة."
+    },
+    {
+      "id": "book-067",
+      "chapter": 6,
+      "question": "إذا تم شراء بضاعة بمبلغ 9,500 على الحساب بخصم نقدي معدله 5%، فما مبلغ الطرف المدين من هذه العملية عند الشراء؟",
+      "options": [
+        {
+          "key": "A",
+          "text": "10,000"
+        },
+        {
+          "key": "B",
+          "text": "9,500"
+        },
+        {
+          "key": "C",
+          "text": "9,025"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "C",
+      "answerText": "9,025",
+      "sourcePage": 17,
+      "sourcePageOptions": 17,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "calculation",
+      "chapterTitle": "المحاضرة السادسة",
+      "type": "mcq",
+      "formulaIds": [
+        "L04",
+        "L05"
+      ],
+      "sourceDisagreement": {
+        "exerciseFileAnswer": "C",
+        "summaryFileAnswer": "B",
+        "note": "ملف الأسئلة يحدد C (9,025)، بينما مفتاح الملخص يحدد B. اعتمدنا علامة ملف الأسئلة كما هي، وأظهرنا الاختلاف للتنبيه."
+      },
+      "explanation": ""
+    },
+    {
+      "id": "book-068",
+      "chapter": 6,
+      "question": "إذا تم شراء بضاعة بمبلغ 10,500 بخصم تجاري قدره 500 ونقدي 5%، فما مبلغ الطرف الدائن من العملية عند الشراء؟",
+      "options": [
+        {
+          "key": "A",
+          "text": "10,500"
+        },
+        {
+          "key": "B",
+          "text": "11,000"
+        },
+        {
+          "key": "C",
+          "text": "9,800"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "D",
+      "answerText": "لا شيء مما سبق",
+      "sourcePage": 17,
+      "sourcePageOptions": 17,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "calculation",
+      "chapterTitle": "المحاضرة السادسة",
+      "type": "mcq",
+      "formulaIds": [
+        "L04",
+        "L05"
+      ]
+    },
+    {
+      "id": "book-069",
+      "chapter": 6,
+      "question": "إذا تم بيع بضاعة بمبلغ 5,000 بخصم تجاري معدله 10%، فما مبلغ الطرف الدائن من هذه العملية؟",
+      "options": [
+        {
+          "key": "A",
+          "text": "500"
+        },
+        {
+          "key": "B",
+          "text": "5,000"
+        },
+        {
+          "key": "C",
+          "text": "4,500"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "C",
+      "answerText": "4,500",
+      "sourcePage": 17,
+      "sourcePageOptions": 17,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "calculation",
+      "chapterTitle": "المحاضرة السادسة",
+      "type": "mcq",
+      "formulaIds": [
+        "L04",
+        "L05"
+      ]
+    },
+    {
+      "id": "book-070",
+      "chapter": 6,
+      "question": "إذا تم بيع بضاعة بمبلغ 9,000 بخصم تجاري معدله 10% ونقدي معدله 10% وحُصلت القيمة نقداً، فما مبلغ الطرف الدائن لهذه العملية؟",
+      "options": [
+        {
+          "key": "A",
+          "text": "10,980"
+        },
+        {
+          "key": "B",
+          "text": "8,100"
+        },
+        {
+          "key": "C",
+          "text": "10,000"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "B",
+      "answerText": "8,100",
+      "sourcePage": 18,
+      "sourcePageOptions": 18,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "calculation",
+      "chapterTitle": "المحاضرة السادسة",
+      "type": "mcq",
+      "formulaIds": [
+        "L04",
+        "L05"
+      ]
+    },
+    {
+      "id": "book-071",
+      "chapter": 6,
+      "question": "إذا تم بيع بضاعة بمبلغ 9,000 بخصم تجاري معدله 10% ونقدي معدله 10% وحُصلت القيمة نقداً، فما مبلغ الصندوق؟",
+      "options": [
+        {
+          "key": "A",
+          "text": "10,980"
+        },
+        {
+          "key": "B",
+          "text": "8,100"
+        },
+        {
+          "key": "C",
+          "text": "7,290"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "C",
+      "answerText": "7,290",
+      "sourcePage": 18,
+      "sourcePageOptions": 18,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "calculation",
+      "chapterTitle": "المحاضرة السادسة",
+      "type": "mcq",
+      "formulaIds": [
+        "L04",
+        "L05"
+      ]
+    },
+    {
+      "id": "book-072",
+      "chapter": 6,
+      "question": "الخصم ال ذي يمنح مقابل التعجيل في سداد الديون",
+      "options": [
+        {
+          "key": "A",
+          "text": "خصم نقدي"
+        },
+        {
+          "key": "B",
+          "text": "خصم تجاري"
+        },
+        {
+          "key": "C",
+          "text": "كال الإجابتين"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "A",
+      "answerText": "خصم نقدي",
+      "sourcePage": 18,
+      "sourcePageOptions": 18,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "خصم نقدي.",
+      "summaryAnswer": "A",
+      "summaryQuestion": "الخصم الذي يمنح مقابل التعجيل في سداد الديون هو",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة السادسة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "خصم نقدي."
+    },
+    {
+      "id": "book-073",
+      "chapter": 6,
+      "question": "الخصم ال ذي يمنح لتشجيع الم على شتري زيادة الكمية",
+      "options": [
+        {
+          "key": "A",
+          "text": "خصم نقدي"
+        },
+        {
+          "key": "B",
+          "text": "خصم تجاري"
+        },
+        {
+          "key": "C",
+          "text": "كال الإجابتين"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "B",
+      "answerText": "خصم تجاري",
+      "sourcePage": 18,
+      "sourcePageOptions": 18,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "خصم تجاري.",
+      "summaryAnswer": "B",
+      "summaryQuestion": "الخصم الذي يمنح لتشجيع المشتري على زيادة الكمية هو",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة السادسة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "خصم تجاري."
+    },
+    {
+      "id": "book-074",
+      "chapter": 6,
+      "question": "الخصم الذي ال يسجل محاسبياً",
+      "options": [
+        {
+          "key": "A",
+          "text": "خصم نقدي"
+        },
+        {
+          "key": "B",
+          "text": "خصم تجاري"
+        },
+        {
+          "key": "C",
+          "text": "كال الإجابتين"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "B",
+      "answerText": "خصم تجاري",
+      "sourcePage": 18,
+      "sourcePageOptions": 18,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "الخصم التجاري.",
+      "summaryAnswer": "B",
+      "summaryQuestion": "الخصم الذي ال يسجل محاسبياً هو",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة السادسة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "الخصم التجاري."
+    },
+    {
+      "id": "book-075",
+      "chapter": 7,
+      "question": "بموجب نظام الجرد النهائي للبضاعة تسجل مصاريف شراء البضاعة بحساب",
+      "options": [
+        {
+          "key": "A",
+          "text": "البضاعة"
+        },
+        {
+          "key": "B",
+          "text": "المشتريات"
+        },
+        {
+          "key": "C",
+          "text": "تكلفة المبيعات"
+        },
+        {
+          "key": "D",
+          "text": "مصاريف الشراء"
+        }
+      ],
+      "answer": "D",
+      "answerText": "مصاريف الشراء",
+      "sourcePage": 19,
+      "sourcePageOptions": 19,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswer": "D",
+      "summaryQuestion": "بموجب نظام الجرد النهائي للبضاعه تسجل مصاريف شراء البضاعه بحساب",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة السابعة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-076",
+      "chapter": 7,
+      "question": "عند المعالجة المحاسبية لمصاريف الشراء ومصاريف البيع البد من معرفة بدفع",
+      "options": [
+        {
+          "key": "A",
+          "text": "من يتحمل تلك المصاريف"
+        },
+        {
+          "key": "B",
+          "text": "من يقوم بدفعها فعال"
+        },
+        {
+          "key": "C",
+          "text": "A + B"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "C",
+      "answerText": "A + B",
+      "sourcePage": 19,
+      "sourcePageOptions": 19,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "من يتحمل المصاريف ويدفعها",
+      "summaryAnswer": "C",
+      "summaryQuestion": "عند المعالجه المحاسبيه لمصاريف الشراء ومصاريف البيع البد من معرفة",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة السابعة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "من يتحمل المصاريف ويدفعها"
+    },
+    {
+      "id": "book-077",
+      "chapter": 7,
+      "question": "كان إذا شرط التسليم للبضائع محالت البائع فإن من يتحمل مصاريف نقل البضاعة لمحالت المشتري",
+      "options": [
+        {
+          "key": "A",
+          "text": "البائع"
+        },
+        {
+          "key": "B",
+          "text": "المشتري"
+        },
+        {
+          "key": "C",
+          "text": "A + B"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "B",
+      "answerText": "المشتري",
+      "sourcePage": 19,
+      "sourcePageOptions": 19,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "chapterTitle": "المحاضرة السابعة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-078",
+      "chapter": 7,
+      "question": "إذا كان شرط التسليم للبضائع محالت المشتري فإن من يتحمل مصاريف نقل البضاعة لمحالت المشتري",
+      "options": [
+        {
+          "key": "A",
+          "text": "المشتري البائع"
+        },
+        {
+          "key": "B",
+          "text": "المشتري"
+        },
+        {
+          "key": "C",
+          "text": "A + B"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "A",
+      "answerText": "المشتري البائع",
+      "sourcePage": 19,
+      "sourcePageOptions": 19,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "chapterTitle": "المحاضرة السابعة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-079",
+      "chapter": 7,
+      "question": "إذا كانت المنشأة تتحمل مصاريف الشراء وقام المورد بدفع هذه المصاريف فإن الطرف المدين من القيد المحاسبي",
+      "options": [
+        {
+          "key": "A",
+          "text": "المحاسبي ح مصاريف"
+        },
+        {
+          "key": "B",
+          "text": "ح المورد"
+        },
+        {
+          "key": "C",
+          "text": "ح الصندوق"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "A",
+      "answerText": "المحاسبي ح مصاريف",
+      "sourcePage": 19,
+      "sourcePageOptions": 19,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "chapterTitle": "المحاضرة السابعة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-080",
+      "chapter": 7,
+      "question": "إذا كانت المنشأة تتحمل مصاريف الشراء وقام المورد بدفع هذه المصاريف فإن الطرف الدائن من القيد المحاسبي ح مصاريف",
+      "options": [
+        {
+          "key": "A",
+          "text": "المحاسبي ح مصاريف الشراء"
+        },
+        {
+          "key": "B",
+          "text": "ح الصندوق"
+        },
+        {
+          "key": "C",
+          "text": "ح المورد"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "C",
+      "answerText": "ح المورد",
+      "sourcePage": 20,
+      "sourcePageOptions": 20,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "chapterTitle": "المحاضرة السابعة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-081",
+      "chapter": 7,
+      "question": "إذا كان المورد يتحمل مصاريف الشراء فإن الطرف المدين من القيد المحاسبي في دفاتر المنشأة ح مصاريف",
+      "options": [
+        {
+          "key": "A",
+          "text": "ح مصاريف"
+        },
+        {
+          "key": "B",
+          "text": "ح الصندوق"
+        },
+        {
+          "key": "C",
+          "text": "ح المورد"
+        },
+        {
+          "key": "D",
+          "text": "ال يسجل قيد"
+        }
+      ],
+      "answer": "D",
+      "answerText": "ال يسجل قيد",
+      "sourcePage": 20,
+      "sourcePageOptions": 20,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswer": "D",
+      "summaryQuestion": "اذا كان المورد يتحمل مصاريف الشراء فإن الطرف المدين من القيد المحاسبي في دفاتر المنشأة",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة السابعة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-082",
+      "chapter": 7,
+      "question": "إذا كان المورد يتحمل مصاريف الشراء، وقامت المنشأة بدفع هذه المصاريف نيابة عنه، فإن الطرف المدين من القيد المحاسبي في دفاتر المنشأة ح مصاريف",
+      "options": [
+        {
+          "key": "A",
+          "text": "المدين من القيد المحاسبي المورد"
+        },
+        {
+          "key": "B",
+          "text": "في دفاتر المنشأة الصندوق"
+        },
+        {
+          "key": "C",
+          "text": "ح مصاريف"
+        },
+        {
+          "key": "D",
+          "text": "يسج قيد"
+        }
+      ],
+      "answer": "A",
+      "answerText": "المدين من القيد المحاسبي المورد",
+      "sourcePage": 20,
+      "sourcePageOptions": 20,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "chapterTitle": "المحاضرة السابعة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-083",
+      "chapter": 7,
+      "question": "إذا كان المورد يتحمل مصاريف الشراء، وقامت المنشأة بدفع هذه المصاريف نيابة عنه، فإن الطرف الدائن من القيد المحاسبي في دفاتر المنشأة ح مصاريف",
+      "options": [
+        {
+          "key": "A",
+          "text": "الدائن من القيد المحاسبي ح المورد"
+        },
+        {
+          "key": "B",
+          "text": "في دفاتر المنشأة ح الصندوق"
+        },
+        {
+          "key": "C",
+          "text": "ح مصاريف الشراء"
+        },
+        {
+          "key": "D",
+          "text": "ال يسجل قيد"
+        }
+      ],
+      "answer": "B",
+      "answerText": "في دفاتر المنشأة ح الصندوق",
+      "sourcePage": 20,
+      "sourcePageOptions": 20,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "chapterTitle": "المحاضرة السابعة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-084",
+      "chapter": 7,
+      "question": "إذا كانت المنشأة تتحمل مصاريف البيع، فإن الطرف المدين من القيد المحاسبي المسجل في دفاتر ها",
+      "options": [
+        {
+          "key": "A",
+          "text": "ح الز بون"
+        },
+        {
+          "key": "B",
+          "text": "ح مصاريف"
+        },
+        {
+          "key": "C",
+          "text": "ح الصندوق"
+        },
+        {
+          "key": "D",
+          "text": "ال يسجل قيد"
+        }
+      ],
+      "answer": "B",
+      "answerText": "ح مصاريف",
+      "sourcePage": 20,
+      "sourcePageOptions": 21,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "الصندوق",
+      "summaryAnswer": "C",
+      "summaryQuestion": "إذا كانت المنشأة تتحمل مصاريف البيع فإن الطرف الدائن من القيد المحاسبي المسجل في دفاترها",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة السابعة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "الصندوق"
+    },
+    {
+      "id": "book-085",
+      "chapter": 7,
+      "question": "إذا كانت المنشأة تتحمل مصاريف البيع، فإن الطرف الدائن من القيد المحاسبي المسجل في دفاتر ها ح مصاريف",
+      "options": [
+        {
+          "key": "A",
+          "text": "ح الز بون"
+        },
+        {
+          "key": "B",
+          "text": "ح مصاريف البيع"
+        },
+        {
+          "key": "C",
+          "text": "ح الصندوق"
+        },
+        {
+          "key": "D",
+          "text": "ال يسجل قيد"
+        }
+      ],
+      "answer": "C",
+      "answerText": "ح الصندوق",
+      "sourcePage": 21,
+      "sourcePageOptions": 21,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "chapterTitle": "المحاضرة السابعة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-086",
+      "chapter": 7,
+      "question": "إذا كانت المنشأة تتحمل مصاريف البيع، وقام الز بون بدفع هذه المصاريف نيابة عنها فإن الطرف المدين من القيد المحاسبي المسجل في دفاتر ها ح مصاريف",
+      "options": [
+        {
+          "key": "A",
+          "text": "المدين من القيد المحاسبي ح الز بون"
+        },
+        {
+          "key": "B",
+          "text": "المسجل في دفاتر ها ح مصاريف البيع"
+        },
+        {
+          "key": "C",
+          "text": "ح الصندوق"
+        },
+        {
+          "key": "D",
+          "text": "ال يسجل قيد"
+        }
+      ],
+      "answer": "B",
+      "answerText": "المسجل في دفاتر ها ح مصاريف البيع",
+      "sourcePage": 21,
+      "sourcePageOptions": 21,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "chapterTitle": "المحاضرة السابعة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-087",
+      "chapter": 7,
+      "question": "إذا كانت المنشأة تتحمل مصاريف البيع، وقام الز بون بدفع هذه المصاريف نيابة عنها فإن الطرف الدائن من القيد المحاسبي المسجل في دفاتر ها ح مصاريف",
+      "options": [
+        {
+          "key": "A",
+          "text": "الدائن من القيد المحاسبي ح الز بون"
+        },
+        {
+          "key": "B",
+          "text": "المسجل في دفاتر ها ح مصاريف"
+        },
+        {
+          "key": "C",
+          "text": "ح الصندوق"
+        },
+        {
+          "key": "D",
+          "text": "ال يسجل قيد"
+        }
+      ],
+      "answer": "A",
+      "answerText": "الدائن من القيد المحاسبي ح الز بون",
+      "sourcePage": 21,
+      "sourcePageOptions": 21,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "chapterTitle": "المحاضرة السابعة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-088",
+      "chapter": 7,
+      "question": "إذا كان الز بون يتحمل مصاريف البيع فإن المنشأة تسجل الطرف المدين من القيد في دفاتر ها ح مصاريف",
+      "options": [
+        {
+          "key": "A",
+          "text": "ح الز بون"
+        },
+        {
+          "key": "B",
+          "text": "ح مصاريف"
+        },
+        {
+          "key": "C",
+          "text": "ح الصندوق"
+        },
+        {
+          "key": "D",
+          "text": "ال يسجل قيد"
+        }
+      ],
+      "answer": "D",
+      "answerText": "ال يسجل قيد",
+      "sourcePage": 21,
+      "sourcePageOptions": 21,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswer": "D",
+      "summaryQuestion": "إذا كان الزبون يتحمل مصاريف البيع فإن المنشأة تسجل الطرف المدين من القيد في دفاترها",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة السابعة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-089",
+      "chapter": 7,
+      "question": "إذا كان الز بون يتحمل مصاريف البيع، وقامت المنشأة بدفع هذه المصاريف، فإن الطرف المدين من القيد في دفاتر ها ح مصاريف",
+      "options": [
+        {
+          "key": "A",
+          "text": "القيد في دفاتر ها ح الز بون"
+        },
+        {
+          "key": "B",
+          "text": "ح مصاريف"
+        },
+        {
+          "key": "C",
+          "text": "ح الصندوق"
+        },
+        {
+          "key": "D",
+          "text": "ال يسجل قيد"
+        }
+      ],
+      "answer": "A",
+      "answerText": "القيد في دفاتر ها ح الز بون",
+      "sourcePage": 22,
+      "sourcePageOptions": 22,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "chapterTitle": "المحاضرة السابعة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-090",
+      "chapter": 7,
+      "question": "إذا كان الز بون يتحمل مصاريف البيع، وقامت المنشأة بدفع هذه المصاريف، فإن الطرف الدائن من القيد في دفاتر ها ح مصاريف",
+      "options": [
+        {
+          "key": "A",
+          "text": "القيد في دفاتر ها ح الز بون"
+        },
+        {
+          "key": "B",
+          "text": "ح مصاريف البيع"
+        },
+        {
+          "key": "C",
+          "text": "ح الصندوق"
+        },
+        {
+          "key": "D",
+          "text": "ال يسجل قيد"
+        }
+      ],
+      "answer": "C",
+      "answerText": "ح الصندوق",
+      "sourcePage": 22,
+      "sourcePageOptions": 22,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "chapterTitle": "المحاضرة السابعة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-091",
+      "chapter": 7,
+      "question": "تعتبر مردودات ومسموحات المشتريات",
+      "options": [
+        {
+          "key": "A",
+          "text": "تخفيض"
+        },
+        {
+          "key": "B",
+          "text": "تخفيض"
+        },
+        {
+          "key": "C",
+          "text": "زيادة المشتريات"
+        },
+        {
+          "key": "D",
+          "text": "زيادة المبيعات"
+        }
+      ],
+      "answer": "A",
+      "answerText": "تخفيض",
+      "sourcePage": 22,
+      "sourcePageOptions": 22,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "تخفيض للمشتريات.",
+      "summaryAnswer": "A",
+      "summaryQuestion": "تعتبر مردودات ومسموحات المشتريات",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة السابعة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "تخفيض للمشتريات."
+    },
+    {
+      "id": "book-092",
+      "chapter": 7,
+      "question": "تعتبر مسموحات المشتريات",
+      "options": [
+        {
+          "key": "A",
+          "text": "ربح للمنشأة"
+        },
+        {
+          "key": "B",
+          "text": "خسارة للمنشأة"
+        },
+        {
+          "key": "C",
+          "text": "ربح للمور د"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "A",
+      "answerText": "ربح للمنشأة",
+      "sourcePage": 22,
+      "sourcePageOptions": 22,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswer": "C",
+      "summaryQuestion": "تعتبر مسموحات المشتريات",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة السابعة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-093",
+      "chapter": 7,
+      "question": "إن طبيعة مردودات ومسموحات المشتريات",
+      "options": [
+        {
+          "key": "A",
+          "text": "مدينة"
+        },
+        {
+          "key": "B",
+          "text": "دائنة"
+        },
+        {
+          "key": "C",
+          "text": "A + B"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "B",
+      "answerText": "دائنة",
+      "sourcePage": 22,
+      "sourcePageOptions": 22,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswer": "B",
+      "summaryQuestion": "إن طبيعة مردودات ومسموحات المشتريات",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة السابعة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-094",
+      "chapter": 7,
+      "question": "تعتبر مسموحات المبيعات",
+      "options": [
+        {
+          "key": "A",
+          "text": "ربح للمنشأة"
+        },
+        {
+          "key": "B",
+          "text": "خسارة للمنشأة"
+        },
+        {
+          "key": "C",
+          "text": "ربح للمور د"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "B",
+      "answerText": "خسارة للمنشأة",
+      "sourcePage": 22,
+      "sourcePageOptions": 23,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswer": "C",
+      "summaryQuestion": "تعتبر مردودات المبيعات",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة السابعة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-095",
+      "chapter": 7,
+      "question": "تعتبر مسموحات المبيعات",
+      "options": [
+        {
+          "key": "A",
+          "text": "ربح للمنشأة"
+        },
+        {
+          "key": "B",
+          "text": "خسارة للمور د"
+        },
+        {
+          "key": "C",
+          "text": "ربح للز بون"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "D",
+      "answerText": "لا شيء مما سبق",
+      "sourcePage": 23,
+      "sourcePageOptions": 23,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswer": "B",
+      "summaryQuestion": "تعتبر مسموحات المبيعات",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة السابعة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-096",
+      "chapter": 8,
+      "question": "تعتبر البضاعة في المنشآت التجارية",
+      "options": [
+        {
+          "key": "A",
+          "text": "أصال ثابتا"
+        },
+        {
+          "key": "B",
+          "text": "أصال متداو ال"
+        },
+        {
+          "key": "C",
+          "text": "مصروفا"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "B",
+      "answerText": "أصال متداو ال",
+      "sourcePage": 24,
+      "sourcePageOptions": 24,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "أصال متداوال",
+      "summaryAnswer": "B",
+      "summaryQuestion": "1تعتبر البضاعة في المنشآت التجارية",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الثامنة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "أصال متداوال"
+    },
+    {
+      "id": "book-097",
+      "chapter": 8,
+      "question": "تسجل عمليات البضاعة وفق نظام الجرد",
+      "options": [
+        {
+          "key": "A",
+          "text": "الجرد المستمر"
+        },
+        {
+          "key": "B",
+          "text": "الجرد النهائي"
+        },
+        {
+          "key": "C",
+          "text": "A أو B"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "C",
+      "answerText": "A أو B",
+      "sourcePage": 24,
+      "sourcePageOptions": 24,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "الجرد المستمر",
+      "summaryAnswer": "A",
+      "summaryQuestion": "2تسجل عمليات البضاعة وفق نظام",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الثامنة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "الجرد المستمر"
+    },
+    {
+      "id": "book-098",
+      "chapter": 8,
+      "question": "عند شراء البضاعة وفق نظام الجرد المستمر يكون الطرف المدين من القيد المحاسبي ح",
+      "options": [
+        {
+          "key": "A",
+          "text": "بضاعة"
+        },
+        {
+          "key": "B",
+          "text": "مشتريات"
+        },
+        {
+          "key": "C",
+          "text": "مبيعات"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "A",
+      "answerText": "بضاعة",
+      "sourcePage": 24,
+      "sourcePageOptions": 24,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswer": "B",
+      "summaryQuestion": "3عند شراء البضاعة وفق نظام الجرد المستمر يكون الطرف المدين من القيد المحاسبي",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الثامنة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-099",
+      "chapter": 8,
+      "question": "عند تسجيل القيد المحاسبي الخاص بمصاريف نقل المشتريات يكون الطرف المدين ح",
+      "options": [
+        {
+          "key": "A",
+          "text": "مصاريف الشراء"
+        },
+        {
+          "key": "B",
+          "text": "بضاعة"
+        },
+        {
+          "key": "C",
+          "text": "مشتريات"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "A",
+      "answerText": "مصاريف الشراء",
+      "sourcePage": 24,
+      "sourcePageOptions": 24,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswer": "B",
+      "summaryQuestion": "4عند تسجيل القيد المحاسبي الخاص بمصاريف نقل المشتريات يكون الطرف المدين",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الثامنة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-100",
+      "chapter": 8,
+      "question": "عند در البضاعة نقدا إلى المورد يكون الطرف المدين من القيد المحاسبي ح مردودات مردودات",
+      "options": [
+        {
+          "key": "A",
+          "text": "مردودات المشتريات"
+        },
+        {
+          "key": "B",
+          "text": "مردودات المبيعات"
+        },
+        {
+          "key": "C",
+          "text": "صندوقا"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "C",
+      "answerText": "صندوقا",
+      "sourcePage": 25,
+      "sourcePageOptions": 25,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "حساب الصندوق",
+      "summaryAnswer": "C",
+      "summaryQuestion": "5عند رد البضاعة نقدا إلى المورد يكون الطرف المدين من القيد المحاسبي",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الثامنة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "حساب الصندوق"
+    },
+    {
+      "id": "book-101",
+      "chapter": 8,
+      "question": "عند االتفاق مع المورد على االحتفاظ بالبضاعة مقابل تخفيض ثمنها يكون الطرف الدائن من القيد المحاسبي ح مردودات مردودات",
+      "options": [
+        {
+          "key": "A",
+          "text": "المحاسبي ح مردودات المشتريات"
+        },
+        {
+          "key": "B",
+          "text": "مردودات المبيعات"
+        },
+        {
+          "key": "C",
+          "text": "بضاعة"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "D",
+      "answerText": "لا شيء مما سبق",
+      "sourcePage": 25,
+      "sourcePageOptions": 25,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "chapterTitle": "المحاضرة الثامنة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-102",
+      "chapter": 8,
+      "question": "عند السداد النقدي للمور د واالستفادة من مبلغ الحسم يسجل هذا الحسم تحت حساب",
+      "options": [
+        {
+          "key": "A",
+          "text": "الحسم الممنوح"
+        },
+        {
+          "key": "B",
+          "text": "بضاعة"
+        },
+        {
+          "key": "C",
+          "text": "الحسم المكتسب"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "C",
+      "answerText": "الحسم المكتسب",
+      "sourcePage": 25,
+      "sourcePageOptions": 25,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "calculation",
+      "summaryAnswerText": "الحسم المكتسب",
+      "summaryAnswer": "C",
+      "summaryQuestion": "7عند السداد النقدي للمورد واالستفادة من مبلغ الحسم يسجل هذا الحسم تحت حساب",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الثامنة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "الحسم المكتسب"
+    },
+    {
+      "id": "book-103",
+      "chapter": 8,
+      "question": "عند رد البضاعة من قبل الزبون، يكون الطرف المدين من القيد المحاسبي المثبت بسعر البيع:",
+      "options": [
+        {
+          "key": "A",
+          "text": "مردودات المبيعات"
+        },
+        {
+          "key": "B",
+          "text": "بضاعة"
+        },
+        {
+          "key": "C",
+          "text": "تكلفة البضاعة المباعة"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "A",
+      "answerText": "مردودات المبيعات",
+      "sourcePage": 25,
+      "sourcePageOptions": 25,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "مردودات المبيعات",
+      "summaryAnswer": "A",
+      "summaryQuestion": "9عند رد البضاعة من قبل الزبون يكون الطرف المدين من القيد المحاسبي المثبت بسعر البيع",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الثامنة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "مردودات المبيعات"
+    },
+    {
+      "id": "book-104",
+      "chapter": 8,
+      "question": "عند در البضاعة من الز بون نسجل في الطرف الدائن من قيد الإثبات بسعر التكلفة",
+      "options": [
+        {
+          "key": "A",
+          "text": "بضاعة"
+        },
+        {
+          "key": "B",
+          "text": "تكلفة البضاعة المباعة"
+        },
+        {
+          "key": "C",
+          "text": "مدينين"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "C",
+      "answerText": "مدينين",
+      "sourcePage": 26,
+      "sourcePageOptions": 26,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "بضاعة",
+      "summaryAnswer": "A",
+      "summaryQuestion": "عند رد البضاعة من الزبون نسجل في الطرف الدائن من القيد المحاسبي من قيد االثبات بسعر التكلفة",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الثامنة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "بضاعة"
+    },
+    {
+      "id": "book-105",
+      "chapter": 8,
+      "question": "بالنسبة للحسم على المبيعات، يسجل تحت حساب:",
+      "options": [
+        {
+          "key": "A",
+          "text": "الحسم الممنوح"
+        },
+        {
+          "key": "B",
+          "text": "الحسم المكتسب"
+        },
+        {
+          "key": "C",
+          "text": "بضاعة"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "A",
+      "answerText": "الحسم الممنوح",
+      "sourcePage": 26,
+      "sourcePageOptions": 26,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "calculation",
+      "summaryAnswerText": "الحسم الممنوح.",
+      "summaryAnswer": "A",
+      "summaryQuestion": "بالنسبة للحسم على المبيعات يسجل تحت حساب",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الثامنة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "الحسم الممنوح."
+    },
+    {
+      "id": "book-106",
+      "chapter": 9,
+      "question": "الكمبيالة هي",
+      "options": [
+        {
+          "key": "A",
+          "text": "أمر كتابي"
+        },
+        {
+          "key": "B",
+          "text": "تعهد كتابي"
+        },
+        {
+          "key": "C",
+          "text": "أمر شفهي"
+        },
+        {
+          "key": "D",
+          "text": "تعهد شفهي"
+        }
+      ],
+      "answer": "A",
+      "answerText": "أمر كتابي",
+      "sourcePage": 27,
+      "sourcePageOptions": 27,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "أمر كتابي",
+      "summaryAnswer": "A",
+      "summaryQuestion": "1الكمبيالة هي",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة التاسعة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "أمر كتابي"
+    },
+    {
+      "id": "book-107",
+      "chapter": 9,
+      "question": "الكمبيالة تصدر عن",
+      "options": [
+        {
+          "key": "A",
+          "text": "الساحب"
+        },
+        {
+          "key": "B",
+          "text": "المسحوب عليه"
+        },
+        {
+          "key": "C",
+          "text": "A + B"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "A",
+      "answerText": "الساحب",
+      "sourcePage": 27,
+      "sourcePageOptions": 27,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "الساحب",
+      "summaryAnswer": "A",
+      "summaryQuestion": "2الكبيالة تصدر عن",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة التاسعة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "الساحب"
+    },
+    {
+      "id": "book-108",
+      "chapter": 9,
+      "question": "عدد أشخاص الكمبيالة في الحالة العادية",
+      "options": [
+        {
+          "key": "A",
+          "text": "واحد"
+        },
+        {
+          "key": "B",
+          "text": "اثنان"
+        },
+        {
+          "key": "C",
+          "text": "ثالثة"
+        },
+        {
+          "key": "D",
+          "text": "أربعة"
+        }
+      ],
+      "answer": "C",
+      "answerText": "ثالثة",
+      "sourcePage": 27,
+      "sourcePageOptions": 27,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "ثالثة",
+      "summaryAnswer": "C",
+      "summaryQuestion": "3عدد أشخاص الكمبيالة في الحالة العادية",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة التاسعة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "ثالثة"
+    },
+    {
+      "id": "book-109",
+      "chapter": 9,
+      "question": "يكون عدد أشخاص الكمبيالة اثنين في حالة",
+      "options": [
+        {
+          "key": "A",
+          "text": "الساحب نفسه المسحوب عليه"
+        },
+        {
+          "key": "B",
+          "text": "هو الساحب هو نفسه المستفيد"
+        },
+        {
+          "key": "C",
+          "text": "المسحوب عليه هو نفسه المستفيد"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "B",
+      "answerText": "هو الساحب هو نفسه المستفيد",
+      "sourcePage": 27,
+      "sourcePageOptions": 27,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "المسحوب عليه هو نفسه المستفيد",
+      "summaryAnswer": "C",
+      "summaryQuestion": "4يكون عدد أشخاص الكمبيالة اثنين في حالة",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة التاسعة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "المسحوب عليه هو نفسه المستفيد"
+    },
+    {
+      "id": "book-110",
+      "chapter": 9,
+      "question": "محر ر الكمبيالة هو",
+      "options": [
+        {
+          "key": "A",
+          "text": "المسحوب عليه"
+        },
+        {
+          "key": "B",
+          "text": "الساحب"
+        },
+        {
+          "key": "C",
+          "text": "المستفيد"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "B",
+      "answerText": "الساحب",
+      "sourcePage": 27,
+      "sourcePageOptions": 27,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "الساحب",
+      "summaryAnswer": "B",
+      "summaryQuestion": "5محرر الكمبيالة هو",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة التاسعة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "الساحب"
+    },
+    {
+      "id": "book-111",
+      "chapter": 9,
+      "question": "قابل الكمبيالة هو",
+      "options": [
+        {
+          "key": "A",
+          "text": "المسحوب عليه"
+        },
+        {
+          "key": "B",
+          "text": "الساحب"
+        },
+        {
+          "key": "C",
+          "text": "المستفيد"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "A",
+      "answerText": "المسحوب عليه",
+      "sourcePage": 27,
+      "sourcePageOptions": 28,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "المسحوب عليه",
+      "summaryAnswer": "A",
+      "summaryQuestion": "6قابل الكمبيالة هو",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة التاسعة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "المسحوب عليه"
+    },
+    {
+      "id": "book-112",
+      "chapter": 9,
+      "question": "يكون قبول الكمبيالة ب",
+      "options": [
+        {
+          "key": "A",
+          "text": "التوقيع عليها"
+        },
+        {
+          "key": "B",
+          "text": "استالمها من الدائن"
+        },
+        {
+          "key": "C",
+          "text": "القبول الشفهي"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "A",
+      "answerText": "التوقيع عليها",
+      "sourcePage": 28,
+      "sourcePageOptions": 28,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "التوقيع عليها",
+      "summaryAnswer": "A",
+      "summaryQuestion": "7يكون قبول الكمبيالة ب",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة التاسعة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "التوقيع عليها"
+    },
+    {
+      "id": "book-113",
+      "chapter": 9,
+      "question": "مسؤولية المدين عن الكمبيالة تنتهي ب",
+      "options": [
+        {
+          "key": "A",
+          "text": "التوقيع عليها"
+        },
+        {
+          "key": "B",
+          "text": "إعادة الكمبيالة للدائن"
+        },
+        {
+          "key": "C",
+          "text": "سداد قيمتها للمستفيد"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "C",
+      "answerText": "سداد قيمتها للمستفيد",
+      "sourcePage": 28,
+      "sourcePageOptions": 28,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "سداد قيمتها للمستفيد",
+      "summaryAnswer": "C",
+      "summaryQuestion": "8مسؤولية المدين عن الكمبيالة تنتهي ب",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة التاسعة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "سداد قيمتها للمستفيد"
+    },
+    {
+      "id": "book-114",
+      "chapter": 9,
+      "question": "السند الإذني هو",
+      "options": [
+        {
+          "key": "A",
+          "text": "أمر كتابي"
+        },
+        {
+          "key": "B",
+          "text": "تعهد كتابي"
+        },
+        {
+          "key": "C",
+          "text": "أمر شفهي"
+        },
+        {
+          "key": "D",
+          "text": "تعهد شفهي"
+        }
+      ],
+      "answer": "B",
+      "answerText": "تعهد كتابي",
+      "sourcePage": 28,
+      "sourcePageOptions": 28,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "تعهد كتابي",
+      "summaryAnswer": "B",
+      "summaryQuestion": "9السند الإذني هو",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة التاسعة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "تعهد كتابي"
+    },
+    {
+      "id": "book-115",
+      "chapter": 9,
+      "question": "يقوم بتحرير السند الإذني",
+      "options": [
+        {
+          "key": "A",
+          "text": "المدين"
+        },
+        {
+          "key": "B",
+          "text": "الدائن"
+        },
+        {
+          "key": "C",
+          "text": "A + B"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "A",
+      "answerText": "المدين",
+      "sourcePage": 28,
+      "sourcePageOptions": 28,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "المدين.",
+      "summaryAnswer": "A",
+      "summaryQuestion": "يقوم بتحرير السند الأذني",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة التاسعة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "المدين."
+    },
+    {
+      "id": "book-116",
+      "chapter": 9,
+      "question": "عدد أشخاص السند الإذني",
+      "options": [
+        {
+          "key": "A",
+          "text": "واحد"
+        },
+        {
+          "key": "B",
+          "text": "اثنان"
+        },
+        {
+          "key": "C",
+          "text": "ثالثة"
+        },
+        {
+          "key": "D",
+          "text": "أربعة"
+        }
+      ],
+      "answer": "B",
+      "answerText": "اثنان",
+      "sourcePage": 28,
+      "sourcePageOptions": 28,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "اثنان.",
+      "summaryAnswer": "B",
+      "summaryQuestion": "عدد أشخاص السند الإذني",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة التاسعة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "اثنان."
+    },
+    {
+      "id": "book-117",
+      "chapter": 9,
+      "question": "يحتاج السند الإذني إلى",
+      "options": [
+        {
+          "key": "A",
+          "text": "قبول المدين"
+        },
+        {
+          "key": "B",
+          "text": "قبول الدائن"
+        },
+        {
+          "key": "C",
+          "text": "A + B"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "A",
+      "answerText": "قبول المدين",
+      "sourcePage": 28,
+      "sourcePageOptions": 28,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswer": "D",
+      "summaryQuestion": "يحتاج السند الإذني إلى قبول",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة التاسعة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-118",
+      "chapter": 9,
+      "question": "تحتاج الكمبيالة إلى",
+      "options": [
+        {
+          "key": "A",
+          "text": "قبول المدين"
+        },
+        {
+          "key": "B",
+          "text": "قبول الدائن"
+        },
+        {
+          "key": "C",
+          "text": "A + B"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "A",
+      "answerText": "قبول المدين",
+      "sourcePage": 28,
+      "sourcePageOptions": 29,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "المدين.",
+      "summaryAnswer": "A",
+      "summaryQuestion": "تحتاج الكمبيالة إلى قبول",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة التاسعة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "المدين."
+    },
+    {
+      "id": "book-119",
+      "chapter": 9,
+      "question": "تعد ورقة القبض من حسابات",
+      "options": [
+        {
+          "key": "A",
+          "text": "الأصول"
+        },
+        {
+          "key": "B",
+          "text": "الالتزامات"
+        },
+        {
+          "key": "C",
+          "text": "حقوق الملكية"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "A",
+      "answerText": "الأصول",
+      "sourcePage": 29,
+      "sourcePageOptions": 29,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "الأصول.",
+      "summaryAnswer": "A",
+      "summaryQuestion": "تعد ورقة القبض من حسابات",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة التاسعة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "الأصول."
+    },
+    {
+      "id": "book-120",
+      "chapter": 9,
+      "question": "تعد ورقة الدفع من حسابات",
+      "options": [
+        {
+          "key": "A",
+          "text": "الأصول"
+        },
+        {
+          "key": "B",
+          "text": "الالتزامات"
+        },
+        {
+          "key": "C",
+          "text": "حقوق الملكية"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "B",
+      "answerText": "الالتزامات",
+      "sourcePage": 29,
+      "sourcePageOptions": 29,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "الالتزامات.",
+      "summaryAnswer": "B",
+      "summaryQuestion": "تعد ورقة الدفع من حسابات",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة التاسعة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "الالتزامات."
+    },
+    {
+      "id": "book-121",
+      "chapter": 9,
+      "question": "تعد ورقة القبض ذات طبيعة:",
+      "options": [
+        {
+          "key": "A",
+          "text": "مدينة"
+        },
+        {
+          "key": "B",
+          "text": "دائنة"
+        }
+      ],
+      "answer": "A",
+      "answerText": "مدينة",
+      "sourcePage": 29,
+      "sourcePageOptions": 29,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "مدينة.",
+      "summaryAnswer": "A",
+      "summaryQuestion": "تعد ورقة القبض ذات طبيعة",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة التاسعة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "مدينة."
+    },
+    {
+      "id": "book-122",
+      "chapter": 9,
+      "question": "تعد ورقة الدفع ذات طبيعة:",
+      "options": [
+        {
+          "key": "A",
+          "text": "مدينة"
+        },
+        {
+          "key": "B",
+          "text": "دائنة"
+        }
+      ],
+      "answer": "B",
+      "answerText": "دائنة",
+      "sourcePage": 29,
+      "sourcePageOptions": 29,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "دائنة.",
+      "summaryAnswer": "B",
+      "summaryQuestion": "تعد ورقة الدفع ذات طبيعة",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة التاسعة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "دائنة."
+    },
+    {
+      "id": "book-123",
+      "chapter": 9,
+      "question": "عند الحصول على ورقة القبض، تجعل في الطرف:",
+      "options": [
+        {
+          "key": "A",
+          "text": "المدين"
+        },
+        {
+          "key": "B",
+          "text": "الدائن"
+        }
+      ],
+      "answer": "A",
+      "answerText": "المدين",
+      "sourcePage": 29,
+      "sourcePageOptions": 29,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "chapterTitle": "المحاضرة التاسعة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-124",
+      "chapter": 9,
+      "question": "عند التصرف بورقة القبض، تجعل في الطرف:",
+      "options": [
+        {
+          "key": "A",
+          "text": "المدين"
+        },
+        {
+          "key": "B",
+          "text": "الدائن"
+        }
+      ],
+      "answer": "B",
+      "answerText": "الدائن",
+      "sourcePage": 29,
+      "sourcePageOptions": 29,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "المدين.",
+      "summaryAnswer": "A",
+      "summaryQuestion": "عند الحصول على ورقة القبض تجعل في الطرف",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة التاسعة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "المدين."
+    },
+    {
+      "id": "book-125",
+      "chapter": 9,
+      "question": "تتكون مصاريف اآلجيو من",
+      "options": [
+        {
+          "key": "A",
+          "text": "الفائدة"
+        },
+        {
+          "key": "B",
+          "text": "مصروفات التحصيل"
+        },
+        {
+          "key": "C",
+          "text": "عمولة التحصيل"
+        },
+        {
+          "key": "D",
+          "text": "كل ما سبق"
+        }
+      ],
+      "answer": "B",
+      "answerText": "مصروفات التحصيل",
+      "sourcePage": 29,
+      "sourcePageOptions": 29,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "مصروفات التحصيل.",
+      "summaryAnswer": "B",
+      "summaryQuestion": "تتكون مصاريف اآلجيو من",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة التاسعة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "مصروفات التحصيل."
+    },
+    {
+      "id": "book-126",
+      "chapter": 9,
+      "question": "عند خصم ورقة القبض لدى المصرف ورفض المدين سداد قيمة الورقة بتاريخ االستحقاق، تقع مسؤولية الدفع على",
+      "options": [
+        {
+          "key": "A",
+          "text": "مسؤولية الدفع على ائن الحامل"
+        },
+        {
+          "key": "B",
+          "text": "المدين"
+        },
+        {
+          "key": "C",
+          "text": "المصرف"
+        },
+        {
+          "key": "D",
+          "text": "ال شي ا سبق"
+        }
+      ],
+      "answer": "A",
+      "answerText": "مسؤولية الدفع على ائن الحامل",
+      "sourcePage": 30,
+      "sourcePageOptions": 30,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "calculation",
+      "summaryAnswer": "A",
+      "summaryQuestion": "عند خصم ورقة القبض لدى المصرف ورفض المدين سداد قيمة الورقة بتاريخ االستحقاق فمسؤولية الدفع على",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة التاسعة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-127",
+      "chapter": 9,
+      "question": "أو راق الدفع هي الكمبياالت والسندات الصادرة عن سدادا للديون",
+      "options": [
+        {
+          "key": "A",
+          "text": "المنشأة"
+        },
+        {
+          "key": "B",
+          "text": "الدائنون"
+        },
+        {
+          "key": "C",
+          "text": "A + B"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "C",
+      "answerText": "A + B",
+      "sourcePage": 30,
+      "sourcePageOptions": 30,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "المنشأة.",
+      "summaryAnswer": "A",
+      "summaryQuestion": "أوراق الدفع هي الكمبياالت والسندات الصادرة عن.....سدادا للديون",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة التاسعة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "المنشأة."
+    },
+    {
+      "id": "book-128",
+      "chapter": 10,
+      "question": "يتحقق الإيراد المحاسبي بالبيع اآلجل أو",
+      "options": [
+        {
+          "key": "A",
+          "text": "بالبيع النقدي"
+        },
+        {
+          "key": "B",
+          "text": "بالبيع اآلجل أو"
+        },
+        {
+          "key": "C",
+          "text": "بالتسليم للز بون"
+        },
+        {
+          "key": "D",
+          "text": "A + B"
+        }
+      ],
+      "answer": "D",
+      "answerText": "A + B",
+      "sourcePage": 31,
+      "sourcePageOptions": 31,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "chapterTitle": "المحاضرة العاشرة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-129",
+      "chapter": 10,
+      "question": "يتم قياس تكلفة المبيعات والمصروفات من أجل بيان نتائج بيان المركز بيان الوضع",
+      "options": [
+        {
+          "key": "A",
+          "text": "بيان نتائج"
+        },
+        {
+          "key": "B",
+          "text": "بيان المركز"
+        },
+        {
+          "key": "C",
+          "text": "بيان الوضع"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "A",
+      "answerText": "بيان نتائج",
+      "sourcePage": 31,
+      "sourcePageOptions": 31,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "chapterTitle": "المحاضرة العاشرة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-130",
+      "chapter": 10,
+      "question": "وفق أساس االستحقاق المحاسبي يعتر ف بالإيرادات بالإيرادات بالإيرادات والمصاريف بة ما",
+      "options": [
+        {
+          "key": "A",
+          "text": "بالإيرادات والمصاريف التي تمت نقدا"
+        },
+        {
+          "key": "B",
+          "text": "بالإيرادات والمصاريف اآلجلة"
+        },
+        {
+          "key": "C",
+          "text": "بالإيرادات والمصاريف الم التي تخص المالية"
+        },
+        {
+          "key": "D",
+          "text": "كتسبة كل ما الفترة سبق"
+        }
+      ],
+      "answer": "B",
+      "answerText": "بالإيرادات والمصاريف اآلجلة",
+      "sourcePage": 31,
+      "sourcePageOptions": 31,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "chapterTitle": "المحاضرة العاشرة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-131",
+      "chapter": 10,
+      "question": "يستخدم حساب المتاجرة من أجل",
+      "options": [
+        {
+          "key": "A",
+          "text": "الأعمال المتعلقة"
+        },
+        {
+          "key": "B",
+          "text": "الأعمال الجارية"
+        },
+        {
+          "key": "C",
+          "text": "C + B"
+        }
+      ],
+      "answer": "A",
+      "answerText": "الأعمال المتعلقة",
+      "sourcePage": 31,
+      "sourcePageOptions": 32,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "تحديد نتيجة الأعمال المتعلقة بالبضائع",
+      "summaryAnswer": "A",
+      "summaryQuestion": "4يستخدم حساب المتاجرة من أجل",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة العاشرة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "تحديد نتيجة الأعمال المتعلقة بالبضائع"
+    },
+    {
+      "id": "book-132",
+      "chapter": 10,
+      "question": "في المرحلة الأو من لى حساب الأرباح والخسائر يستخدم من أجل تحديد نتيجة تحديد نتيجة تحديد نتيجة الأعمال",
+      "options": [
+        {
+          "key": "A",
+          "text": "تحديد نتيجة الأعمال المتعلقة بالبضائع"
+        },
+        {
+          "key": "B",
+          "text": "تحديد نتيجة الأعمال الجارية التشغيلية"
+        },
+        {
+          "key": "C",
+          "text": "تحديد نتيجة الصافية"
+        },
+        {
+          "key": "D",
+          "text": "الأعمال D C + B"
+        }
+      ],
+      "answer": "D",
+      "answerText": "الأعمال D C + B",
+      "sourcePage": 32,
+      "sourcePageOptions": 32,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "chapterTitle": "المحاضرة العاشرة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-133",
+      "chapter": 10,
+      "question": "يستخدم حساب الأرباح والخسائر الختامي من أجل تحديد نتيجة تحديد نتيجة تحديد نتيجة الأعمال",
+      "options": [
+        {
+          "key": "A",
+          "text": "تحديد نتيجة الأعمال المتعلقة"
+        },
+        {
+          "key": "B",
+          "text": "تحديد نتيجة الأعمال الجارية"
+        },
+        {
+          "key": "C",
+          "text": "تحديد نتيجة الصافية"
+        },
+        {
+          "key": "D",
+          "text": "الأعمال D C + B"
+        }
+      ],
+      "answer": "D",
+      "answerText": "الأعمال D C + B",
+      "sourcePage": 32,
+      "sourcePageOptions": 32,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "chapterTitle": "المحاضرة العاشرة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-134",
+      "chapter": 10,
+      "question": "مجمل الربح هو الفرق بين المبيعات المبيعات المبيعات",
+      "options": [
+        {
+          "key": "A",
+          "text": "المبيعات صافي تكلفة المبيعات"
+        },
+        {
+          "key": "B",
+          "text": "و صافي المبيعات وتكلفة المشتريات"
+        },
+        {
+          "key": "C",
+          "text": "صافي و المصروفات الت"
+        },
+        {
+          "key": "D",
+          "text": "المبيعات ال شيء D شغيلية مما سبق"
+        }
+      ],
+      "answer": "C",
+      "answerText": "صافي و المصروفات الت",
+      "sourcePage": 32,
+      "sourcePageOptions": 32,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "chapterTitle": "المحاضرة العاشرة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-135",
+      "chapter": 10,
+      "question": "تعتبر الفوائد المدينة أحد عناصر:",
+      "options": [],
+      "answer": null,
+      "answerText": "المصروفات التشغيلية (كما ورد في الملخص).",
+      "sourcePage": 33,
+      "sourcePageOptions": 33,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "chapterTitle": "المحاضرة العاشرة",
+      "type": "recall",
+      "formulaIds": []
+    },
+    {
+      "id": "book-136",
+      "chapter": 10,
+      "question": "تعتبر الفوائد الدائنة أحد عناصر:",
+      "options": [],
+      "answer": null,
+      "answerText": "الإيرادات غير العادية.",
+      "sourcePage": 33,
+      "sourcePageOptions": 33,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "chapterTitle": "المحاضرة العاشرة",
+      "type": "recall",
+      "formulaIds": []
+    },
+    {
+      "id": "book-137",
+      "chapter": 10,
+      "question": "تعتبر خسارة بيع الأصل أحد عناصر:",
+      "options": [],
+      "answer": null,
+      "answerText": "المصروفات غير العادية.",
+      "sourcePage": 33,
+      "sourcePageOptions": 33,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "calculation",
+      "chapterTitle": "المحاضرة العاشرة",
+      "type": "recall",
+      "formulaIds": []
+    },
+    {
+      "id": "book-138",
+      "chapter": 10,
+      "question": "يعتبر الإيجار المدين المدفوع من قبل المنشأة لمبنى مستخدم في نشاطها أحد عناصر:",
+      "options": [],
+      "answer": null,
+      "answerText": "المصروفات التشغيلية.",
+      "sourcePage": 33,
+      "sourcePageOptions": 33,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "chapterTitle": "المحاضرة العاشرة",
+      "type": "recall",
+      "formulaIds": []
+    },
+    {
+      "id": "book-139",
+      "chapter": 10,
+      "question": "يعتبر ربح بيع الأصل أحد عناصر",
+      "options": [
+        {
+          "key": "A",
+          "text": "التشغيلي الجارية"
+        },
+        {
+          "key": "B",
+          "text": "الغير عادية"
+        },
+        {
+          "key": "C",
+          "text": "الإيراد الغير عادية"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "C",
+      "answerText": "الإيراد الغير عادية",
+      "sourcePage": 33,
+      "sourcePageOptions": 34,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "calculation",
+      "summaryAnswerText": "الإيرادات الغير عادية.",
+      "summaryAnswer": "C",
+      "summaryQuestion": "يعتبر ربح الأصل أحد عناصر",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة العاشرة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "الإيرادات الغير عادية."
+    },
+    {
+      "id": "book-140",
+      "chapter": 10,
+      "question": "يعتبر الإيجار الدائن المقبوض من قبل المنشأة أحد عناصر المصروفات الت ة المصروفات الإيرادات الغير",
+      "options": [
+        {
+          "key": "A",
+          "text": "المصروفات التشغيلي الجارية"
+        },
+        {
+          "key": "B",
+          "text": "ة المصروفات الغير عادية"
+        },
+        {
+          "key": "C",
+          "text": "الإيرادات الغير عادية"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "C",
+      "answerText": "الإيرادات الغير عادية",
+      "sourcePage": 34,
+      "sourcePageOptions": 34,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "chapterTitle": "المحاضرة العاشرة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-141",
+      "chapter": 10,
+      "question": "يعتبر إيراد الأو راق المالية أحدض عناصر المصروفات الت ة المصروفات الإيرادات الغير",
+      "options": [
+        {
+          "key": "A",
+          "text": "المصروفات التشغيلي الجارية"
+        },
+        {
+          "key": "B",
+          "text": "ة المصروفات الغير عادية"
+        },
+        {
+          "key": "C",
+          "text": "الإيرادات الغير عادية"
+        },
+        {
+          "key": "D",
+          "text": "الإيرادات العادية"
+        }
+      ],
+      "answer": "C",
+      "answerText": "الإيرادات الغير عادية",
+      "sourcePage": 34,
+      "sourcePageOptions": 34,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "chapterTitle": "المحاضرة العاشرة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-142",
+      "chapter": 10,
+      "question": "يتحدد ربح النشاط من الجاري خلال الفرق بين مجمل الربح و المصروفات الت ة المصروفات الإيرادات الغير",
+      "options": [
+        {
+          "key": "A",
+          "text": "المصروفات التشغيلي"
+        },
+        {
+          "key": "B",
+          "text": "ة المصروفات"
+        },
+        {
+          "key": "C",
+          "text": "الإيرادات الغير"
+        },
+        {
+          "key": "D",
+          "text": "كل ما سبق"
+        }
+      ],
+      "answer": "D",
+      "answerText": "كل ما سبق",
+      "sourcePage": 34,
+      "sourcePageOptions": 34,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "calculation",
+      "chapterTitle": "المحاضرة العاشرة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-143",
+      "chapter": 10,
+      "question": "إن ربح النشاط هو الجاري نفسه صافي الربح في حالة عدم وجود وجود مصاريف وجود مصاريف عدم وجود مصاريف",
+      "options": [
+        {
+          "key": "A",
+          "text": "وجود مصاريف غير عادية و إيرادات غير عادية"
+        },
+        {
+          "key": "B",
+          "text": "عدم وجود مصاريف غير عادية و إيرادات غير عادية"
+        },
+        {
+          "key": "C",
+          "text": "وجود مصاريف غير عادية وعدم وجود إيرادات غير عادية"
+        },
+        {
+          "key": "D",
+          "text": "عدم وجود مصاريف غير عادية ووجود إيرادات غير عادية"
+        }
+      ],
+      "answer": "B",
+      "answerText": "عدم وجود مصاريف غير عادية و إيرادات غير عادية",
+      "sourcePage": 34,
+      "sourcePageOptions": 34,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "calculation",
+      "chapterTitle": "المحاضرة العاشرة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-144",
+      "chapter": 10,
+      "question": "إذا بلغت تكلفة المبيعات 400,000 والمبيعات الصافية 600,000 فإن مجمل الربح يساوي",
+      "options": [
+        {
+          "key": "A",
+          "text": "200,000"
+        },
+        {
+          "key": "B",
+          "text": "1,000,000"
+        },
+        {
+          "key": "C",
+          "text": "1,200,000"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "A",
+      "answerText": "200,000",
+      "sourcePage": 34,
+      "sourcePageOptions": 35,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "calculation",
+      "summaryAnswer": "A",
+      "summaryQuestion": "إذا بلغت تكلفة المبيعات 400,000والمبيعات الصافية 600,000فإن مجمل الربح يساوي200,000",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة العاشرة",
+      "type": "mcq",
+      "formulaIds": [
+        "L10",
+        "L16"
+      ]
+    },
+    {
+      "id": "book-145",
+      "chapter": 10,
+      "question": "إذا كانت تكلفة البضاعة المعدة للبيع 650,000، وتكلفة المشتريات 250,000، وتكلفة بضاعة آخر المدة 350,000، فما تكلفة المبيعات؟",
+      "options": [
+        {
+          "key": "A",
+          "text": "600,000"
+        },
+        {
+          "key": "B",
+          "text": "1,000,000"
+        },
+        {
+          "key": "C",
+          "text": "400,000"
+        },
+        {
+          "key": "D",
+          "text": "300,000"
+        }
+      ],
+      "answer": "D",
+      "answerText": "300,000",
+      "sourcePage": 35,
+      "sourcePageOptions": 35,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "calculation",
+      "chapterTitle": "المحاضرة العاشرة",
+      "type": "mcq",
+      "formulaIds": [
+        "L09"
+      ]
+    },
+    {
+      "id": "book-146",
+      "chapter": 10,
+      "question": "إذا بلغ ربح النشاط التشغيلي خلال الفترة المالية 60,000 وبلغت المصاريف التشغيلية 40,000، فإن مجمل الربح يساوي:",
+      "options": [
+        {
+          "key": "A",
+          "text": "20,000"
+        },
+        {
+          "key": "B",
+          "text": "60,000"
+        },
+        {
+          "key": "C",
+          "text": "40,000"
+        },
+        {
+          "key": "D",
+          "text": "100,000"
+        }
+      ],
+      "answer": "D",
+      "answerText": "100,000",
+      "sourcePage": 35,
+      "sourcePageOptions": 35,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "calculation",
+      "chapterTitle": "المحاضرة العاشرة",
+      "type": "mcq",
+      "formulaIds": [
+        "L23"
+      ]
+    },
+    {
+      "id": "book-147",
+      "chapter": 10,
+      "question": "إذا بلغ ربح النشاط الجاري خلال فترة مالية 40,000، وبلغ الإيجار الدائن خلالها 10,000، وكان صافي الربح 30,000، فإن خسارة بيع الأصل الثابت تساوي:",
+      "options": [
+        {
+          "key": "A",
+          "text": "60,000"
+        },
+        {
+          "key": "B",
+          "text": "50,000"
+        },
+        {
+          "key": "C",
+          "text": "20,000"
+        },
+        {
+          "key": "D",
+          "text": "30,000"
+        }
+      ],
+      "answer": "C",
+      "answerText": "20,000",
+      "sourcePage": 35,
+      "sourcePageOptions": 35,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "calculation",
+      "chapterTitle": "المحاضرة العاشرة",
+      "type": "mcq",
+      "formulaIds": [
+        "L22"
+      ]
+    },
+    {
+      "id": "book-148",
+      "chapter": 11,
+      "question": "الفرض المحاسبي الذي ينص على تقسيم حياة المشروع إلى فترات مالية عادة ما تكون سنة مالية هو",
+      "options": [
+        {
+          "key": "A",
+          "text": "القياس النقدي"
+        },
+        {
+          "key": "B",
+          "text": "الدوري ة"
+        },
+        {
+          "key": "C",
+          "text": "االاستمرارية"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "C",
+      "answerText": "االاستمرارية",
+      "sourcePage": 36,
+      "sourcePageOptions": 36,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "الدورية",
+      "summaryAnswer": "B",
+      "summaryQuestion": "1الفرض المحاسبي الذي ينص على تقسيم حياة المشروع إلى فترات مالية عادة ما تكون سنة مالية هو",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الحادية عشرة",
+      "type": "mcq",
+      "sourceDisagreement": {
+        "exerciseFileAnswer": "C",
+        "summaryFileAnswer": "B",
+        "summaryAnswerText": "الدورية",
+        "note": "ملف الأسئلة يضع العلامة الخضراء عند C، بينما الملخص يذكر «الدورية» (الخيار B في نسخة الخيارات الموجودة فيه). راجع المصدرين قبل تثبيت الإجابة."
+      },
+      "formulaIds": [],
+      "explanation": "الدورية"
+    },
+    {
+      "id": "book-149",
+      "chapter": 11,
+      "question": "يتم قياس نتائج المشروع من خلال مقابلة إيرادات الفترة المالية مع مصاريف",
+      "options": [
+        {
+          "key": "A",
+          "text": "نفس الفترة"
+        },
+        {
+          "key": "B",
+          "text": "الفترة المالية"
+        },
+        {
+          "key": "C",
+          "text": "الفترة المالية"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "A",
+      "answerText": "نفس الفترة",
+      "sourcePage": 36,
+      "sourcePageOptions": 36,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswerText": "نفس الفترة",
+      "summaryAnswer": "A",
+      "summaryQuestion": "2يتم قياس نتائج المشروع من خلال مقابلة إيرادات الفترة المالية مع مصاريف",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الحادية عشرة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "نفس الفترة"
+    },
+    {
+      "id": "book-150",
+      "chapter": 11,
+      "question": "ما يخص العام من المصروفات يقفل في:",
+      "options": [
+        {
+          "key": "A",
+          "text": "الميزانية العمومية"
+        },
+        {
+          "key": "B",
+          "text": "حساب المتاجرة"
+        },
+        {
+          "key": "C",
+          "text": "حساب الأرباح والخسائر"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "C",
+      "answerText": "حساب الأرباح والخسائر",
+      "sourcePage": 36,
+      "sourcePageOptions": 36,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "concept",
+      "summaryAnswer": "C",
+      "summaryQuestion": "4ما يخص العام من المصروفات يقفل في",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الحادية عشرة",
+      "type": "mcq",
+      "formulaIds": []
+    },
+    {
+      "id": "book-151",
+      "chapter": 11,
+      "question": "إذا كان ما يخص العام من المصروف 20,000 والمدفوع فعلاً 25,000، فماذا ينتج؟",
+      "options": [
+        {
+          "key": "A",
+          "text": "مصروف مقدم"
+        },
+        {
+          "key": "B",
+          "text": "مصروف مستحق"
+        },
+        {
+          "key": "C",
+          "text": "لا توجد تسوية جردية"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "A",
+      "answerText": "مصروف مقدم",
+      "sourcePage": 37,
+      "sourcePageOptions": 37,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "calculation",
+      "summaryAnswerText": "مصروف مقدم",
+      "summaryAnswer": "A",
+      "summaryQuestion": "8إذا كان ما يخص العام من المصروف 20,000والمدفوع فعال 25.000وبالتالي لدينا",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الحادية عشرة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "مصروف مقدم"
+    },
+    {
+      "id": "book-152",
+      "chapter": 11,
+      "question": "إذا كان ما يخص العام من المصروف 20,000 والمدفوع فعال 15,000 وبالتالي لدينا A مصروف لا يوجد تسوية",
+      "options": [
+        {
+          "key": "A",
+          "text": "مصروف مقدم"
+        },
+        {
+          "key": "B",
+          "text": "مصروف مستحق"
+        },
+        {
+          "key": "C",
+          "text": "لا يوجد تسوية جردية"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "B",
+      "answerText": "مصروف مستحق",
+      "sourcePage": 37,
+      "sourcePageOptions": 37,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "calculation",
+      "summaryAnswerText": "مصروف مستحق",
+      "summaryAnswer": "B",
+      "summaryQuestion": "9إذا كان ما يخص العام من المصروف 20,000والمدفوع فعال 15.000وبالتالي لدينا",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الحادية عشرة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "مصروف مستحق"
+    },
+    {
+      "id": "book-153",
+      "chapter": 11,
+      "question": "إذا كان ما يخص العام من المصروف 20,000 والمدفوع فعال 20,000 وبالتالي لدينا A مصروف لا يوجد تسوية",
+      "options": [
+        {
+          "key": "A",
+          "text": "مصروف مقدم"
+        },
+        {
+          "key": "B",
+          "text": "مصروف ستحق"
+        },
+        {
+          "key": "C",
+          "text": "لا يوجد تسوية جردية"
+        },
+        {
+          "key": "D",
+          "text": "لا شيء مما سبق"
+        }
+      ],
+      "answer": "C",
+      "answerText": "لا يوجد تسوية جردية",
+      "sourcePage": 37,
+      "sourcePageOptions": 37,
+      "source": "أسئلة المقرر محلولة لمادة BAC 401",
+      "kind": "calculation",
+      "summaryAnswerText": "ال توجد تسوية",
+      "summaryAnswer": "C",
+      "summaryQuestion": "إذا كان ما يخص العام من المصروف 20,000والمدفوع فعال 20.000وبالتالي لدينا",
+      "summarySource": "ملخص مدخل إلى المحاسبة",
+      "chapterTitle": "المحاضرة الحادية عشرة",
+      "type": "mcq",
+      "formulaIds": [],
+      "explanation": "ال توجد تسوية"
+    },
+    {
+      "id": "summary-001",
+      "chapter": 8,
+      "chapterTitle": "المحاضرة الثامنة",
+      "type": "recall",
+      "question": "عند بيع البضاعة للزبائن، نقوم بتسجيل:",
+      "answerText": "قيدين محاسبيين فقط.",
+      "source": "ملخص مدخل إلى المحاسبة",
+      "formulaIds": [],
+      "explanation": "إجابة الملخص في سؤال المحاضرة الثامنة."
+    },
+    {
+      "id": "summary-002",
+      "chapter": 8,
+      "chapterTitle": "المحاضرة الثامنة",
+      "type": "recall",
+      "question": "بالنسبة لقيد مسموحات المبيعات، نقوم بتسجيل:",
+      "answerText": "قيداً محاسبياً واحداً فقط.",
+      "source": "ملخص مدخل إلى المحاسبة",
+      "formulaIds": [],
+      "explanation": "إجابة الملخص في سؤال المحاضرة الثامنة."
+    },
+    {
+      "id": "summary-003",
+      "chapter": 10,
+      "chapterTitle": "المحاضرة العاشرة",
+      "type": "recall",
+      "question": "صافي المبيعات يساوي المبيعات بعد طرح مردودات ومسموحات المبيعات، مع جمع الخصم الممنوح وفق الصيغة الواردة في الملخص.",
+      "answerText": "الصيغة كما وردت في الملخص: صافي المبيعات = المبيعات − (مردودات ومسموحات المبيعات) مع جمع الخصم الممنوح.",
+      "source": "ملخص مدخل إلى المحاسبة",
+      "formulaIds": [
+        "L13",
+        "L17"
+      ],
+      "explanation": "انتبه إلى أن صيغة هذا السؤال في الملخص غير معتادة مقارنة بقانون صافي المبيعات الوارد في صفحة القوانين؛ راجع النصين قبل اعتمادها.",
+      "kind": "calculation"
+    },
+    {
+      "id": "summary-004",
+      "chapter": 11,
+      "chapterTitle": "المحاضرة الحادية عشرة",
+      "type": "recall",
+      "question": "المصروفات المدفوعة مقدماً ذات طبيعة:",
+      "answerText": "مدينة.",
+      "source": "ملخص مدخل إلى المحاسبة",
+      "formulaIds": []
+    },
+    {
+      "id": "summary-005",
+      "chapter": 11,
+      "chapterTitle": "المحاضرة الحادية عشرة",
+      "type": "recall",
+      "question": "المصروفات المستحقة ذات طبيعة:",
+      "answerText": "دائنة.",
+      "source": "ملخص مدخل إلى المحاسبة",
+      "formulaIds": []
+    },
+    {
+      "id": "summary-006",
+      "chapter": 11,
+      "chapterTitle": "المحاضرة الحادية عشرة",
+      "type": "recall",
+      "question": "الإيرادات المستحقة ذات طبيعة:",
+      "answerText": "مدينة.",
+      "source": "ملخص مدخل إلى المحاسبة",
+      "formulaIds": []
+    },
+    {
+      "id": "summary-007",
+      "chapter": 11,
+      "chapterTitle": "المحاضرة الحادية عشرة",
+      "type": "recall",
+      "question": "الإيرادات المقبوضة مقدماً ذات طبيعة:",
+      "answerText": "دائنة.",
+      "source": "ملخص مدخل إلى المحاسبة",
+      "formulaIds": []
+    }
+  ]
+}

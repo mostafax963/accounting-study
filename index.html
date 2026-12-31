@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <title>المحاسبة | منصة الدراسة</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#" aria-label="الصفحة الرئيسية">
+        <span class="brand-mark">م</span>
+        <span class="brand-copy">
+          <strong>المحاسبة</strong>
+          <small>منصة المراجعة والدراسة</small>
+        </span>
+      </a>
+      <button id="themeToggle" class="theme-toggle" type="button" aria-label="تغيير المظهر">☀️ <span>المظهر الفاتح</span></button>
+    </div>
+    <nav class="main-nav" aria-label="أقسام المادة">
+      <button class="nav-tab active" data-view="questions" type="button">أسئلة المادة</button>
+      <button class="nav-tab" data-view="theory" type="button">نظري المادة</button>
+      <button class="nav-tab" data-view="laws" type="button">القوانين</button>
+    </nav>
+  </header>
+
+  <main id="mainContent" class="container" aria-live="polite">
+    <div class="loading-state"><span class="loader"></span><p>عم نجهّز ملفات المادة…</p></div>
+  </main>
+
+  <footer class="site-footer">
+    <p>منصة مساعدة لدراسة مادة المحاسبة</p>
+    <span>المحتوى مبني على ملفات المقرر المرفقة</span>
+  </footer>
+
+  <script src="app-enhanced.js"></script>
+</body>
+</html>
